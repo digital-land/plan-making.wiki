@@ -50,7 +50,8 @@ The problem with this CDN is that even though its free, it requires your project
 
 Statically is very similar to JsDelivr. It works on public GitHub repositories and hosts the files directly for you. The core difference between the two are how long it caches files for. Where JsDelivr will take up to 7 days to update an existing branch, Statically only caches for 1 day on specified key branches, all over branches are cached for a year.
 
-With this in mind, if we only care for frequently updating a "latest" version and having other version's on their own branch this is a better solution that JsDelivr.
+With this in mind, if we only care for frequently updating a "latest" version and having other version's on their own branch this is a better solution that JsDelivr. For more details on this see "Breaking Changes and Branching Strategy" in the Additional Notes.
+
 
 **Pros**
  - Quick and easy to use
@@ -99,4 +100,18 @@ Looking at the initial list of criteria defined at the start of this document, i
 
 **File Size Limits** - Yes 30mb per file.
 
-Statically is on par or better than the other CDNs in all these categories excluding the file size limits. However the 30mb file size is more than enough for the POC and should cover actual production development for a significant size. This is the one criteria that will need to be monitored as development continues. Changing the CDN in the future is a fairly easy task for developers but getting all your users to update their URLs would be a very difficult task. 
+Statically is on par or better than the other CDNs in all these categories excluding the file size limits. However the 30mb file size is more than enough for the POC and should cover actual production development for a significant size. This is the one criteria that will need to be monitored as development continues. Changing the CDN in the future is a fairly easy task for developers but getting all your users to update their URLs would be a very difficult task.
+
+## Additional notes
+
+### Branching Strategy, Breaking Changes and Release Rollbacks
+Despite what CDN is selected we will most likely want users to use the latest version of our library so that they get all bug fixes and updates. They can do this via the CDN if we have a branch that is regularly updated with the latest stable solution. This would just be our "Main" or "Master" branch in the case of the open source CDNs. This also means that we can have a static URL in our step by step guide.
+
+We would also be able to host specific version for the more tech savvy users. Each version (including the latest) could be on their own branch allowing users to get specific versions via the CDN. For example the "main" branch could always have the most up to date stable release of our component library lets say this is version "1.2.3". Release "1.2.3" would also exist on its own branch called "v1.2.3". A future version "1.4.5" could be hosted on a branch "v1.4.5" if a user needed a new feature but wouldn't need to be rolled out to all users.
+
+There are a few problems with this method and generally with using cached CDNs that need more discussion.
+Firstly if we have and suggest a "Latest" branch, we need to be very careful of breaking changes as this we require all our users to potentially update any data files / configs relating to our library. Since we are being data driven this hopefully shouldn't happen often but a strategy for handling it should be in place.
+
+Another problem is release rollback. Commonly when releasing new code, there is a rollback strategy in case there is a bug that has been missed or generally a problem with the new code. With the free CDNs above, they all cache for at minimum one day. This will make any release process and rollback VERY difficult. It could be a day before the new code is delivered to a user and if there is a mistake, a day before we can roll back to a previous version.
+
+These problems require further discussion and a plan writing down.
