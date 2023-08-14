@@ -84,7 +84,7 @@ However, because React Leaflet has a peer dependency on React, it will download 
 * (Only if we use Preact) Designed for React not Preact and requires React as a peer dependency.
 * Similar to the purely Javascript Leaflet library, the ease of use may actually be a detriment to finding good examples of more complex features, such as site boundary drawing.
 
-# Analysis Outcome
+## Analysis Outcome
 All of the components investigated are capable of providing the functionality we need for this alpha. The most optimal choice seems to be Open Layers. While it has a more complex API to reason with than Leaflet, having this higher ceiling may be beneficial for aspects such as drawing the site boundary.
 
 Drawing boundaries has already been proven in Open Systems Lab’s map component and while there are limitations with that component, their implementation for drawing the boundary could be used as a starting point/example for our tool - as their component is built on top of Open Layers too.
