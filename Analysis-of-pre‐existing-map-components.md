@@ -1,5 +1,3 @@
-# Analysis of Pre-existing Map Components
-
 This document outlines the analysis we have completed on several pre-existing map components we could use in this alpha.
 
 The main attributes we are looking for are:
