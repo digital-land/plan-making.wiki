@@ -24,6 +24,7 @@ The Open Layers API seems to be capable of providing everything we need. One dow
 **Cons:**
 * Library is purely Javascript/Typescript. We would need to write our own React/Preact wrapper component.
 * Documentation is substantial, but not always the easiest to understand and the API has changed over the years meaning some examples are out of data.
+* Doesn't natively support drawing site boundaries, so we would have to implement and maintain this functionality ourselves.
 
 ## [The Open Systems Lab Map](https://github.com/theopensystemslab/map)
 
@@ -63,6 +64,7 @@ The Leaflet API seems to be capable of providing everything we need. One downsid
 **Cons:**
 * Library is purely Javascript/Typescript. We would need to write our own React/Preact wrapper component.
 * Because the library is more user friendly, examples of more complex features such boundary drawing are more difficult to find.
+* Doesn't natively support drawing site boundaries, so we would have to implement and maintain this functionality ourselves.
 
 ## [React Leaflet](https://react-leaflet.js.org/)
 
@@ -83,9 +85,10 @@ However, because React Leaflet has a peer dependency on React, it will download 
 **Cons:**
 * (Only if we use Preact) Designed for React not Preact and requires React as a peer dependency.
 * Similar to the purely Javascript Leaflet library, the ease of use may actually be a detriment to finding good examples of more complex features, such as site boundary drawing.
+* Doesn't natively support drawing site boundaries, so we would have to implement and maintain this functionality ourselves.
 
 ## Analysis Outcome
-All of the components investigated are capable of providing the functionality we need for this alpha. The most optimal choice seems to be Open Layers. While it has a more complex API to reason with than Leaflet, having this higher ceiling may be beneficial for aspects such as drawing the site boundary.
+All of the components investigated are capable of providing the functionality we need. The most optimal choice for production seems to be Open Layers - subject to the outcome of the investigation in this alpha. While it has a more complex API to reason with than Leaflet, having this higher ceiling may be beneficial for aspects such as drawing the site boundary.
 
 Drawing boundaries has already been proven in Open Systems Lab’s map component and while there are limitations with that component, their implementation for drawing the boundary could be used as a starting point/example for our tool - as their component is built on top of Open Layers too.
 
