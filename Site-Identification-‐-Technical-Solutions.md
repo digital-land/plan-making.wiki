@@ -1,4 +1,4 @@
-This write up is part of a series of write ups looking at possible technical solutions to digitising the local plan process. This document should be understandable on its own but it is recommended to read the high level Hosting Options write up to get a view of how the different options fit within the bigger picture. (TODO add hosting options link)
+This write up is part of a series of write ups (TODO add hosting options link) looking at possible technical solutions to digitising the local plan process. This document should be understandable on its own but it is recommended to read the high level Hosting Options write up to get a view of how the different options fit within the bigger picture.
 This document will be focusing specifically on the Site Identification process that has been looked at during the Alpha, not the full end to end journey. That being said, it will reference the Site Assessment process and geographic information system (GIS) mapping tools where relevant due to how tightly coupled they are.  (TODO add write up links)
 
 # Overview
