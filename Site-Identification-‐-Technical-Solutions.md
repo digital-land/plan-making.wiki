@@ -119,7 +119,16 @@ TODO Add examples of both of the above features
 
 UI Schema then lets us specify what “widget” should be used for specific questions. A map is not a default option but they support custom widgets so a new map widget could be added to support this.
 
-TODO add example of ui schema widget
+![image](https://github.com/digital-land/plan-making/assets/110818566/8a6e174c-b3d5-403c-8f21-0126e80c4950)
+
+![image](https://github.com/digital-land/plan-making/assets/110818566/2bf089b9-5912-4151-b610-bb16ec3f80d2)
+
+![image](https://github.com/digital-land/plan-making/assets/110818566/6ebf95fb-c828-4aa5-b661-fc0a7717fe6e)
+
+![image](https://github.com/digital-land/plan-making/assets/110818566/3f6e36b7-555e-4aca-b8f9-2b72abe713ed)
+
+![image](https://github.com/digital-land/plan-making/assets/110818566/74397b2f-bd29-45a9-bc54-376057f84d81)
+
 
 ## Creation of a Schema
 The schemas can be written by hand without the support of tools however this is very technically challenging. There are a few free tools that can help you in generating a JSONSchema and UISchema which make sure you are using the correct key terms and that your schema is valid. This reduces the difficulty but is still not recommended, however is a default option that exists without extra DLUHC work.
