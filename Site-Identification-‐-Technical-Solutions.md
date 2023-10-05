@@ -1,8 +1,10 @@
 This write up is part of a [series of write ups](https://github.com/digital-land/plan-making/wiki) looking at possible technical solutions to digitising the local plan process. This document should be understandable on its own but it is recommended to read the high level [Hosting Options](https://github.com/digital-land/plan-making/wiki/Hosting-Options-Overview) write up to get a view of how the different options fit within the bigger picture.
+
 This document will be focusing specifically on the Site Identification process that has been looked at during the Alpha, not the full end to end journey. That being said, it will reference the Site Assessment process and geographic information system (GIS) mapping tools where relevant due to how tightly coupled they are.  (TODO add write up links)
 
 # Overview
 This document goes into the fine details of different technical options that are available, summarises the findings of the alpha tech investigation, and makes recommendations for going forward from a tech perspective.
+
 The resulting discussion of this write up concludes that the biggest win comes from supporting Local Planning authorities (LPA) to collect GIS data, be that via a full site identification form or a map component that can be used within an existing content management system (CMS) form. Without this support most LPAs will struggle to follow the standards and guidance set out by DLUHC. As well as this, the technical options discussed in this document are not independent of each other. Almost all options can be built upon previous options like stepping stones, meaning the solution can incrementally add more support and advanced features if seen fit.
 
 # Background and current process
