@@ -151,14 +151,17 @@ The second recommendation is the creation of a component to support LPAs collect
 
 This is a crucial bit of functionality that, from speaking to web managers at LPAs, is missing from their current capabilities. It is also a crucial building block for most options detailed above.
 
-## Remaining Questions
-There are a few more intricate questions that need to be answered during the beta.
+## Next Steps
+There are a few more intricate questions that need to be explored going forward.
 
-How much of the site identification form is static across all LPAs and thus can the schema required by the LPAs be simplified?
-How does the site identification form conform to accessibility standards and how might its support be improved?
-What would the cloud storage interface / serverless implementation look like?
-How would DLUHC support PlanX development if that was chosen as an option?
-Further investigation of LPAs preparedness to incorporate the different technical solutions.
+1. It remains to be identified the exact composition of a universal site identification form. A basic form may need to be created with a simple schema, but requirements for site assessment would need to be created in order to determined the best solution for creating and maintaining a form bespoke to individual LPAs.
+2. In a federated scenario, conformity to accessibility standards need to be assessed and supported.
+3. In order to support user functionality, a standardised definition is required for the interface to cloud storage and/or supporting APIs.
+4. Depending on the desire to use existing system, e.g. Plan X, business decisions are required in order to determine the correct support and development needed.
+5. Further investigation of LPAs’ ability and readiness to incorporate the different technical solutions.
+
+
+
 
 
 
