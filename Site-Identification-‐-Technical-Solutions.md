@@ -39,7 +39,7 @@ Firstly, DLUHC could host templates of the schema files that LPAs could download
 A second solution would be a site identification form builder that allows LPAs to create and design their schema on a DLUHC hosted service. Similar to how PlanX currently works. This builder would work independently to the visualisation by allowing the LPA to download the schema, keeping them in ownership of the file.
 
 ### Where does the submitted data get stored?
-Please refer to Federated 4 and Hybrid 1 of the Hosting Options document for full details on this. (TODO add link)
+_Please refer to [Federated 4](https://github.com/digital-land/plan-making/wiki/Hosting-Options-Overview#option-federated-4) and [Hybrid 1](https://github.com/digital-land/plan-making/wiki/Hosting-Options-Overview#option-hybrid-1) of the Hosting Options document for full details on this._
 
 Small changes can be made to allow the component to support either federated data storage or centralised data storage. The component can also be agnostic of the cloud host chosen, be that AWS or Azure etc. However, in order to be agnostic, DLUHC would need to define an interface/contract for implementations to follow.
 
