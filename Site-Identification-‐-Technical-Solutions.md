@@ -109,9 +109,9 @@ Json Schema, in conjunction with UI Schema, was explored as a potential format f
 
 The main constraints and functionality the schema needs to handle, alongside basic data collection, are:
 
-Handle custom data definitions - specifically for gis / map data
-Handle dynamic questions that depend on the outputs of previous question
-Handle custom render types (eg specify it must render a map component)
+* Handle custom data definitions - specifically for gis / map data
+* Handle dynamic questions that depend on the outputs of previous question
+* Handle custom render types (eg specify it must render a map component)
 
 Json Schema can handle both of the first points listed above using the features “definitions” and “schema dependencies”.
 
