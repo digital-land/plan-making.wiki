@@ -12,7 +12,7 @@ As part of the Levelling-up and Regeneration Bill (LURB), regulations will be up
 * Making it easier for the public to engage with the planning system
 * Improving the ability to monitor Local Plan progress nationally.
 
-This alpha investigated DLUHCs technological options, to help LPAs create and maintain timetables.
+This alpha investigated DLUHCs technical options, to help LPAs create and maintain timetables.
 
 
 # Technical Options
