@@ -185,8 +185,6 @@ Every option discussed is technically feasible, but has different benefits and d
 
 The PoC shows that there is a small-scale technically viable solution for timetables which falls under the federated 3 hosting option. This would be a beta service consisting of:
 
-
-
 * Online instructions, including examples and data standards.
 * A small web based service hosted by DLUHC as an enabler to data file creation. The output of which is a single JSON file.
 * Visualisation components, distributed via a CDN, that can be used by LPAs on their websites with a simple code snippet.
