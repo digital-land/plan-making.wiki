@@ -6,7 +6,7 @@ The focus of this page is to provide an overview of the technical solution optio
 
 Under the current Local Plan system, LPAs are required to publish a timetable within a Local Development Scheme (LDS) specifying the stages and timeframes for their preparation of a Local Plan. The LDS is not standardised, and LPAs are required to take the document to their Cabinet for approval before the LDS and timetable can be published. This means that timetables are rarely updated and LPAs are discouraged from making updates which would acknowledge delays.
 
-As part of the Levelling-up and Regeneration Bill (LURB), regulations will be updated to set clear timetables for plan production - with the expectation that they are produced within 30 months and updated at least every five years. This Alpha investigated technological solutions that DLUHC can provide, to help LPAs create and maintain timetables. The main goals of introducing a new timetable process are: freeing up LPA time and resources, making it easier for the public to engage with the planning system, and improving the ability to monitor Local Plan progress nationally.
+As part of the Levelling-up and Regeneration Bill (LURB), regulations will be updated to set clear timetables for plan production - with the expectation that they are produced within 30 months and updated at least every five years. The main goals of introducing a new timetable process are: freeing up LPA time and resources, making it easier for the public to engage with the planning system, and improving the ability to monitor Local Plan progress nationally. This alpha investigated technological solutions DLUHC could provide, to help LPAs create and maintain timetables.
 
 # Technical Options
 
