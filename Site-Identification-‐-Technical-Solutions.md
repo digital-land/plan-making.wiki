@@ -117,9 +117,9 @@ The main constraints and functionality the schema needs to handle, alongside bas
 
 Json Schema can handle both of the first points listed above using the features “definitions” and “schema dependencies”.
 
-![image](https://github.com/digital-land/plan-making/assets/110818566/c5e9999f-f062-47d0-b93e-2613569869f9)
+![image](https://github.com/digital-land/plan-making/assets/110818566/4fb6ea48-08f4-4153-99bd-f4e0ea774a30)
 
-![image](https://github.com/digital-land/plan-making/assets/110818566/db74f73d-df00-454c-84bb-ddd992e62a40)
+![image](https://github.com/digital-land/plan-making/assets/110818566/500b0d22-afc4-446a-b68a-8dbad318c4a3)
 
 
 
