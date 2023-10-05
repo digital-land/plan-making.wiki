@@ -1,7 +1,6 @@
-This document is part of a series looking at possible technical solutions to digitising the local plan process. It should be understandable on its own, but it is recommended to also read the Hosting Options Overview document, to get an idea of how the different options fit within the bigger picture.
+This page is part of a series looking at possible technical solutions to digitising the local plan process. It should be understandable on its own, but it is recommended to also read the [Hosting Options Overview](https://github.com/digital-land/plan-making/wiki/Hosting-Options-Overview), to get an idea of how the different options fit within the bigger picture.
 
-This document focuses on providing an overview of the technical solution options for Local Planning Authorities (LPAs) to create timetables and host them on their local government websites. It will cover the different technical solutions, give an overview of the proof of concept built during the alpha, and provide recommendations going forward into beta.
-
+The focus of this page is to provide an overview of the technical solution options for Local Planning Authorities (LPAs) to create timetables and host them on their local government websites. It will cover the different technical solutions, give an overview of the proof of concept built during the alpha, and provide recommendations going forward into beta.
 
 # Background
 
@@ -9,17 +8,12 @@ Under the current Local Plan system, LPAs are required to publish a timetable wi
 
 As part of the Levelling-up and Regeneration Bill (LURB), regulations will be updated to set clear timetables for plan production - with the expectation that they are produced within 30 months and updated at least every five years. In this Alpha we have been investigating how DLUHC can help LPAs create and maintain timetables. The main goals of introducing a new timetable process are: freeing up LPA time and resources, making it easier for the public to engage with the planning system, and improving the ability to monitor Local Plan progress nationally.
 
-
 # Technical Options
 
 The technical options that were the focus of this alpha can be grouped into 3 categories:
-
-
-
-* Tools and online instructions, including examples and data standards, to aid the **_creation of timetable data_**.
-* Strategies for **_storing timetable data_** so it can be retrieved at a later date.
-* Online instructions and tools to **_visualise timetable data_** on LPAs websites.
-
+* Tools and online instructions, including examples and data standards, to aid the creation of timetable data.
+* Strategies for storing timetable data so it can be retrieved at a later date.
+* Online instructions and tools to visualise timetable data on LPAs websites.
 
 ## Creation of Timetable Data
 
@@ -28,7 +22,6 @@ Currently, many LPA timetables are stored in formats such as PDFs - which are no
 A [draft specification](https://digital-land.github.io/specification/specification/development-plan/) data standard for a timetable currently exists, with the intention to be published as an official data standard under the LURB. With this new standard, the data produced by each LPA should be standardised and in an open data format. This will make timetables both consistent and machine readable.
 
 There are a range of options for how LPAs could create timetables in this new data format. They could create it manually, using online instructions and examples provided by DLUHC, which help them produce accurate data. Alternatively, DLUHC could provide a tool or website to help LPAs generate this data. This could validate that the data LPAs submit is correct, meaning data standards would be more robustly enforced.
-
 
 ### Online Instructions and Data Standards
 
@@ -40,7 +33,6 @@ Manual data creation would also increase the risk of errors in the data. Without
 
 To achieve consistency and allow for national tracking, online instructions and data standards is a bare minimum of what needs to be provided. All of the other solutions below build upon this idea, with the addition of tools/software to help with creating timetables.
 
-
 ### Downloadable Tools
 
 This solution aligns with the Federated 2a hosting option. It would build upon the online instructions and data standards, by also providing a code-based tool to help LPAs validate their timetable data. This tool could be made freely available to all LPAs, by hosting it in a public repository on the Digital Land GitHub instance.
@@ -48,7 +40,6 @@ This solution aligns with the Federated 2a hosting option. It would build upon t
 LPAs would go to the DLUHC hosted website and read the instructions and examples, after which they would use that information to create their own timetable data file. They could then download the tool (the download could be linked to from the online instructions) and run it to validate their data. The checks performed by the tool would ensure that the file meets the data standards e.g. dates are in the right format. If there are errors with the data, a message could be displayed, explaining to the user what needed to be changed. After the data has been corrected, the tool could be run again to verify there are no more errors.
 
 Using a tool to validate the data that LPAs create would reduce the likelihood of errors - assuming that LPAs actually run the tool. While this would reduce the technical onus on LPAs, having to download and run the tool (potentially from the command line) may still be challenging for lower/resourced LPAs
-
 
 ### DLUHC Hosted Website
 
@@ -58,71 +49,67 @@ LPAs would go to the DLUHC hosted website and read the instructions and examples
 
 By having a form hosted on a website, the technical onus on LPAs would be greatly reduced. It could validate the information provided in real time, then if the data is invalid, provide helpful error messages. Plus, the form will output the file in the correct format, reducing the need for the LPA to understand how to structure the data.
 
-
 ### Content Management System
 
-This solution aligns with the Federated 5 and Hybrid 2 hosting options. It would build upon the online instructions and data standards, by also providing a form within a content management system (CMS), to help LPAs create and validate their timetable data. This would be implemented as a library for an existing CMS e.g. [LocalGov Drupal](https://localgovdrupal.org/).
+This solution aligns with the Federated 5 & Hybrid 2 hosting options. It would build upon the online instructions and data standards, by also providing a form within a content management system (CMS), to help LPAs create and validate their timetable data. This would be implemented as a library for an existing CMS e.g. [LocalGov Drupal](https://localgovdrupal.org/).
 
-LPAs would go to the DLUHC hosted website and read the instructions and examples, after which they would then go into their CMS and complete the timetable form. Once the form has been completed, publishing that to the LPAs website could be as simple as clicking a button - depending on the CMS.
+LPAs would go to the DLUHC hosted website and read the instructions and examples for how to create a timetable. After which they would then go into their CMS and complete the timetable form. The form would validate that the information provided is valid, or provide helpful error messages if not. Once the form has been completed, publishing that to the LPAs website could be as simple as clicking a button - depending on the CMS.
 
-A CMS would greatly reduce the technical onus on LPAs, by allowing them to easily create, update and publish timetables. Similar to a webform, it could also validate that the information provided is correct. However, the number of LPAs that could use this system would be limited to those that are using the same CMS that DLUHC choose to support. For example, if the CMS was LocalGov Drupal, only LPAs using LocalGov Drupal would benefit. One solution would be for DLUHC to provide both a hosted webform and a CMS component/module. This would mean maintaining two systems, but would support the maximum number of LPAs.
-
+A CMS would greatly reduce the technical onus on LPAs, by allowing them to easily create, update and publish timetables. However, the number of LPAs that could use this system would be limited to those that are using the same CMS that DLUHC choose to support. For example, if the CMS was LocalGov Drupal, only LPAs using LocalGov Drupal would benefit. One solution would be for DLUHC to provide both a hosted webform and a CMS component/module. This would mean maintaining two systems, but would support the maximum number of LPAs.
 
 ## Storage of Timetable Data
 
-Once a timetable has been created, the datafile needs to be stored somewhere. LPAs will need to retrieve the datafile to visualise it on their websites, and make edits to reflect updates in progress. The two approaches for data storage are federated and centralised. Federated storage means that each datafile would be stored by the LPAs on their own systems. Centralised storage means that the data would be stored on infrastructure owned by DLUHC.
-
+After an LPA has created a timetable, the data file needs to be preserved. This will allow it to be visualised on the LPAs website, as well as edited to reflect updates in progress. There are two approaches for storing data, these are federated and centralised. Federated data storage would mean each data file would be stored by the LPAs on their own systems. Centralised storage would mean each data file would be stored on infrastructure owned and maintained by DLUHC.
 
 ### Federated Data Storage
 
-This solution aligns with the Federated 1, 2a, 2b, 3 & 4 hosting options. Federated data storage means it would be the LPAs who are responsible for storing and maintaining the datafile. They would access the file from within their systems when visualising the output on their websites. If using a tool or web form, as described in the creation of timetable data section above, the file would be saved/downloaded onto the LPAs computer.
+This solution aligns with the Federated 1, 2a, 2b, 3 & 4 hosting options. Each LPA would be responsible for storing and maintaining their timetable data files. If using a form to generate the timetable, once completed, the form would download the data file onto the LPAs computer. Finally, to display that information on the LPAs website, they would have to give their web team a copy of the data file to then visualise.
 
-If the data was stored by each LPA there would be no risk/liability to DLUHC, since they are not responsible for the data. There would also be no need for a login/authentication system, since the files are only accessible on the computers they are stored on, which will already have login/security. Plus, not having DLUHC hosted storage removes the need for dedicated people to manage/maintain it.
+Having the data stored on each LPAs computer removes the risk/liability to DLUHC, as they would not be responsible for data loss. It would also remove the need to have dedicated people within DLUHC to manage and maintain the storage. Furthermore, there would be no need for a login/authentication system, as the data would only be accessible on the computers within the LPA.
 
-Compared to a centralised solution, federated storage does make the timetable creation process less streamlined. It would be more difficult to share data between different people within an LPA. Plus, after data has been shared there is the possibility that it becomes out of sync, since there is no single source of truth. Furthermore, data could be lost or deleted and LPAs would then have to create the timetable again.
-
+However, this solution does have some limitations. By storing the data file on the LPAs computer, it becomes more difficult to share the data within an LPA. Plus, if the data does get shared, any changes made to one file will not be synced with other copies. Over time this will increase the risk of information becoming incorrect or outdated. Moreover, data is more likely to get lost or deleted from an LPAs file system - especially with lower skilled/resourced LPAs, who may not be confident managing multiple versions of files.
 
 ### Centralised Data Storage
 
-This solution aligns with the Hybrid 1 & Centralised hosting option. Centralised data storage means it would be DLUHC who are responsible for storing the timetable datafiles and making them accessible to LPAs to visualise on their websites. After an LPA creates a datafile, it would be stored within DLUHC cloud infrastructure - they would not be given a copy of that file.
+This solution aligns with the Hybrid 1 & Centralised hosting option. DLUHC would be responsible for storing and maintaining each LPAs timetable data files. If using a form to generate the timetable, once completed, the form would save the data file to DLUHC infrastructure. To display the information on their website, the LPAs web team would have to retrieve the file from DLUHCs infrastructure.
 
-Whenever an LPA wants to access a timetable datafile again, they will have to access it via the centralised system. This would remove the risk of LPAs manually editing the datafile or data getting lost. It would also prevent data from becoming out of sync, as there would be a single file that everyone accesses, with any changes made being visible to everyone immediately.
+Not having the data stored on each LPAs computer removes the risk of data becoming out of sync. This is due to their only ever being one central copy of the data; any changes made would be applied to this same file and instantly visible to everyone. Also, there would be no risk of data being lost by the LPAs, as they would not have a copy of the data in the first place.
 
-To control who can access and modify the timetable datafiles, DLUHC would have to provide login/authentication functionality. This could just be providing a username and password, but it would also have to restrict what can be seen to individual LPAs. DLUHC would also have to accept the risk/liability of having all the LPAs data. Plus, they would need to have dedicated people to manage/maintain the storage and authentication systems.
-
+With DLUHC storing and maintaining the timetable data files, they would have to accept the risk/liability of having each LPAs data. DLUHC would also need to have dedicated people to manage and maintain the storage. Managing this storage would include providing each LPA with access to their data via authentication. Authentication could be achieved by making LPAs provide a username and password, but it would also have to restrict what can be seen to individual LPAs, as well as who can view/edit the data.
 
 ## Visualisation of Timetable Data
 
-An LPAs timetable should be accessible via their website. This means taking the timetable datafile they have created and producing a visual output from it. This could be achieved in a number of ways. We could provide only online instructions and data standards, leaving the visualisation up to the individual LPAs and their web teams. Or we could provide a visualisation tool for LPAs to use, allowing them to easily display a timetable on their website.
+By introducing a new data standard for timetable data, it will be machine readable and easier to track nationally. However, a data format such as Comma-Separated Values (CSV) or JavaScript Object Notation (JSON) is difficult for humans to read. To make this information easily accessible and understandable, each LPA will have to convert their data into a more visual format. This visualisation can then be published to the LPAs website, making the timetable both easily understood and accessible to the public.
 
+DLUHC has several options for LPAs to produce a visualisation of their timetable. They could just provide the online instructions and data standards, leaving the visualisation up to the individual LPAs and their web teams. Alternatively, DLUHC could provide a component or module that LPAs could use on their website - taking the data file and displaying it in a more visual format.
 
-### Online Instructions, Including Data Standards and Examples 
+### Online Instructions and Data Standards
 
-This solution aligns with the Federated 1 hosting option. It would be similar to what currently exists, DLUHC would not provide any visualisation tools, but would make timetable data more standardised across the different LPAs. This would be achieved by providing online instructions, including data standards and examples for LPAs to use when creating timetable data. The LPAs web team would then be responsible for visualising this data on their websites.
+This solution aligns with the Federated 1 hosting option. It would be very similar to what currently exists, but with new online instructions, examples and data standards published under the LURB. DLUHC would not provide any tools to help LPA visualise this data, each individual LPA would be responsible for converting the data into a more visual format.
 
-Leaving the visualisation to each individual LPA would result in cosmetic differences between different LPA timetables, and the underlying data would be consistent across all LPAs - because they are adhering to the data standards. However, lower skilled/resourced LPAs may find it difficult to create or update visualisations to work with new data standards.
+Leaving the data visualisations up to each LPA would result in cosmetic differences in presentation. However, the underlying data would be in a consistent format across all LPAs (due to the data standards), thus improving the consistency of the type of information displayed.
 
+Having to create a new visualisation may prove challenging for lower skilled/resourced LPAs. If they currently publish timetables as a PDF, they may struggle to create a new web based display of the timetable. This would be less of a challenge for LPAs that already display timetables on their website, but it would still require work to convert to the new data format.
 
 ### CDN Timetable Component
 
-This solution aligns with the Federated 3, 4 and Hybrid 1 hosting options. A content delivery network (CDN) would be used to distribute a visualisation tool that LPAs can use along with their timetable datafiles. This tool would be client side code which inserts a timetable onto any web page, regardless of the web infrastructure being used by the LPA.
+This solution aligns with the Federated 3, 4 & Hybrid 1 hosting options. DLUHC would distribute a visualisation component that LPAs could use to display timetable data on their websites. A content delivery network (CDN) could be used to freely distribute the component, LPAs would then add the timetable to their website via small code snippets. Online instructions and examples could be published in addition to the component, showing how to incorporate it into existing LPA websites.
 
-Providing a visualisation tool would reduce the technical onus on LPAs, as the visualisation could easily be added to LPAs websites even when they are lower skilled/resourced. This would provide a more consistent visualisation than what currently exists, but would also be optional. Therefore, if more skilled/resourced LPAs wanted to innovate, they would be free to build their own visualisations.
+Providing a component to visualise timetable data would reduce the technical onus on lower skilled/resourced LPAs, as they would not be forced to create their own. But, using the component would not be mandatory either, more skilled/resourced LPAs would be free to innovate and create their own visualisations if desired. Furthermore, the component could be built to support customisation, allowing LPAs to modify its appearance to better match their own website.
 
-There may also be cases where LPAs want to use the CDN component, but modify it to match their website’s existing theme. The component could be built in a way that allows it to be easily customised, by providing CSS classes with defaults that can be overridden. LPA web teams would then be able to adjust the styling of the component to match their website’s colour scheme, typeface, font size, etc.
-
+Distributing the component via a CDN means it could be added to almost any existing LPA website. The code snippets to display the timetable would be static - the only change that would ever be needed, would be to give the component a new/updated timetable file. CDN distribution also means, any updates DLUHC makes would automatically be rolled out to all LPAs using the component.
 
 ### Native Content Management System Module
 
-This solution aligns with the Federated 5 and Hybrid 2 hosting options. This is similar to the CDN Timetable Component solution, but the visualisation would be distributed via a CMS module instead of a CDN. The timetable visualisation tool would be a CMS module that LPAs could incorporate into their existing system. They would complete a form and the visualisation generated would be published to their website with the click of a button.
+This solution aligns with the Federated 5 & Hybrid 2 hosting options. It is similar to the CDN Timetable Component solution, but the visualisation would be distributed via a CMS module instead of a CDN. This would be implemented as a library for an existing CMS e.g. [LocalGov Drupal](https://localgovdrupal.org/) and works in tandem with the CMS data creation solution.
 
-While this would greatly reduce the technical onus on LPAs, allowing them to easily create, update and publish timetables, it would be restricted to the LPAs using the CMS(s) DLUHC choose to support. To provide a solution for the maximum number of LPAs, DLUHC could provide both a Centralised Website and a CMS module. This would allow LPAs who don’t use a CMS, or don’t use a CMS supported by DLUHC, to use the DLUHC hosted website instead. This would, however, mean developing and maintaining two systems.
+LPAs would go into their CMS and complete a form to create a timetable. Upon completion, the form would allow the LPA to publish the timetable to their website. Depending on the CMS, this could be as simple as clicking a button.
 
+A CMS would greatly reduce the technical onus on LPAs, by allowing them to easily create, update and publish timetables. However, the number of LPAs that could use this system would be limited to those that are using the same CMS that DLUHC choose to support. For example, if the CMS was LocalGov Drupal, only LPAs using LocalGov Drupal would benefit. One solution would be for DLUHC to provide both a CDN component and a CMS component/module. This would mean maintaining two systems, but would support the maximum number of LPAs.
 
 # Alpha Investigation and Proof of Concept
 
 As part of the Apha an end-to-end proof of concept for timetables was built. This used the existing timetable data standard, defined by the Planning Data Platform, then built upon that with tools for: data creation, storage and visualisation.
-
 
 ## Creation of Timetable Data
 
