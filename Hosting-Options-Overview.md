@@ -1120,7 +1120,6 @@ href="file:///C:/Users/LFRANC~1/AppData/Local/Temp/msohtmlclip1/01/clip_colorsch
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
 <!--[if gte mso 10]>
 <style>
  /* Style Definitions */
