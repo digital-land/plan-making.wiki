@@ -125,7 +125,7 @@ Json Schema can handle both of the first points listed above using the features 
 
 UI Schema then lets us specify what “widget” should be used for specific questions. A map is not a default option but they support custom widgets so a new map widget could be added to support this.
 
-![image](https://github.com/digital-land/plan-making/assets/110818566/f6312de3-7a68-465b-ba90-18a6bbab3413)
+![image](https://github.com/digital-land/plan-making/assets/110818566/0c5f3455-9d52-48b9-8af8-5710f7cb2cbd)
 
 ![image](https://github.com/digital-land/plan-making/assets/110818566/77337947-09d5-4a16-b4b4-8b31311dedf6)
 
