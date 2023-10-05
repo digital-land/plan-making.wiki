@@ -21,8 +21,8 @@ This previous document was then expanded upon in more detail using detailed diag
 ## Proof of Concepts in SOW13 and SOW14
 As part of the work conducted under statements of work for Selecting and Publicising Sites (SOW13) and Constructing Components of a Local Plan (SOW14), several Proof of Concepts (PoCs) have been developed. There were some important factors with regards to hosting options that were demonstrated in these PoCs: 
 
-•	Validating that a hybrid or federated approach (utilising data standards as the communication between different elements of the overall architecture) can be successfully implemented/hosted by LPAs and accessed by DLUHC.
-•	Demonstrating that simple instructions could be followed by a planner and their web team and used as part of an end-to-end process to create content for the LPA website.
+•Validating that a hybrid or federated approach (utilising data standards as the communication between different elements of the overall architecture) can be successfully implemented/hosted by LPAs and accessed by DLUHC.
+•Demonstrating that simple instructions could be followed by a planner and their web team and used as part of an end-to-end process to create content for the LPA website.
 
 ## Planning Data Platform  
 Just as a quick reminder: the data team have created the Planning Data Platform (PDP) and you can read about the platform on their [Beta Website](https://mcas-proxyweb.mcas.ms/certificate-checker?login=false&originalUrl=https%3A%2F%2Fwww.planning.data.gov.uk.mcas.ms%2Fabout%2F%3FMcasTsid%3D20892&McasCSRF=b9fbf34d1a7da3b26052337962078c6891ce81778dfebf20052db68f653058be). In brief, their aim is to make land and housing data easier to find, understand, use and trust. 
@@ -46,11 +46,11 @@ In brief, it is a self-hosted CMS (Content Management System) and an [open-sourc
 # Hosting Options
 There are several hosting options, and they all fall under the banner of either federated, centralised or hybrid.
 
-Federated: Using a federated architecture pattern that allows data and its processing to be organised and held by each individual LPA but uses standards for interoperability and information sharing designed by DLUHC.
+**Federated**: Using a federated architecture pattern that allows data and its processing to be organised and held by each individual LPA but uses standards for interoperability and information sharing designed by DLUHC.
 
-Centralised: Using a centralised architecture pattern that sees all the functions, resources and data controlled by DLUHC (or a third party) on behalf of all the LPAs.
+**Centralised**: Using a centralised architecture pattern that sees all the functions, resources and data controlled by DLUHC (or a third party) on behalf of all the LPAs.
 
-Hybrid: Using a mixture of mostly federated architecture, but where some of the resources and data is controlled centrally by DLUHC (or a third party) on behalf of all the LPAs.
+**Hybrid**: Using a mixture of mostly federated architecture, but where some of the resources and data is controlled centrally by DLUHC (or a third party) on behalf of all the LPAs.
 
 Each option is accompanied by a diagram and uses the following key to demonstrate “as-is”, “added in a previous option” and “new to this option” items. Thus, indicating how moving through options replaces more and more of the as-is parts.
 
