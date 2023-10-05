@@ -1070,7 +1070,6 @@ href="file:///C:/Users/LFRANC~1/AppData/Local/Temp/msohtmlclip1/01/clip_colorsch
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
 <!--
  /* Font Definitions */
  @font-face
@@ -1142,7 +1141,6 @@ div.WordSection1
 	color:#434343;
 	mso-ansi-language:EN-GB;
 	mso-fareast-language:EN-GB;}
-</style>
 <![endif]-->
 </head>
 
