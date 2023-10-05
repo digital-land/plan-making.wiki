@@ -8,4 +8,4 @@
 
 # SOW14 - Constructing Components of a Digital Local Plan
 - [Timetable Technical Solution Options](https://github.com/digital-land/plan-making/wiki/Timetable-Technical-Solution-Options)
-- Drafting and Publishing Local Plans Solution Options
+- [Drafting and Publishing Local Plans Solution Options](https://github.com/digital-land/plan-making/wiki/Drafting-and-Publishing-Local-Plans-Technical-Solution-Options)
