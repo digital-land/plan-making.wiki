@@ -4,7 +4,7 @@ This document intends to provide an overview of hosting options for consideratio
 ## Disclaimer 
 This document is open to change. It is a work-in-progress and could be built up over time to become more robust pending further research.
 
-#Background
+# Background
 There is existing [guidance for plan making](https://mcas-proxyweb.mcas.ms/certificate-checker?login=false&originalUrl=https%3A%2F%2Fwww.gov.uk.mcas.ms%2Fguidance%2Fplan-making%3FMcasTsid%3D20892&McasCSRF=b9fbf34d1a7da3b26052337962078c6891ce81778dfebf20052db68f653058be), however, there is currently no existing centrally based tools to assist plan makers with production and publication of their local plans. 
  
 The [original research](https://mcas-proxyweb.mcas.ms/certificate-checker?login=false&originalUrl=https%3A%2F%2Fdocs.google.com.mcas.ms%2Fpresentation%2Fu%2F0%2Fd%2F111e1LIZfljAZPk4NdNZdJl1vQqRHYGd7Xy0N_SjTeR0%2Fedit%3FMcasTsid%3D20892&McasCSRF=b9fbf34d1a7da3b26052337962078c6891ce81778dfebf20052db68f653058be%22%20\t%20%22_blank&McasTsid=20892) considered the increasing fidelity and complexity of the digital local plan product format. There are several prototypes that only demonstrate the viewing possibilities, given the local plan has already been written and the data provided to DLUHC, and doesn’t consider any of the plan-making processes.  
@@ -21,8 +21,8 @@ This previous document was then expanded upon in more detail using detailed diag
 ## Proof of Concepts in SOW13 and SOW14
 As part of the work conducted under statements of work for Selecting and Publicising Sites (SOW13) and Constructing Components of a Local Plan (SOW14), several Proof of Concepts (PoCs) have been developed. There were some important factors with regards to hosting options that were demonstrated in these PoCs: 
 
-•Validating that a hybrid or federated approach (utilising data standards as the communication between different elements of the overall architecture) can be successfully implemented/hosted by LPAs and accessed by DLUHC.
-•Demonstrating that simple instructions could be followed by a planner and their web team and used as part of an end-to-end process to create content for the LPA website.
+* Validating that a hybrid or federated approach (utilising data standards as the communication between different elements of the overall architecture) can be successfully implemented/hosted by LPAs and accessed by DLUHC.
+* Demonstrating that simple instructions could be followed by a planner and their web team and used as part of an end-to-end process to create content for the LPA website.
 
 ## Planning Data Platform  
 Just as a quick reminder: the data team have created the Planning Data Platform (PDP) and you can read about the platform on their [Beta Website](https://mcas-proxyweb.mcas.ms/certificate-checker?login=false&originalUrl=https%3A%2F%2Fwww.planning.data.gov.uk.mcas.ms%2Fabout%2F%3FMcasTsid%3D20892&McasCSRF=b9fbf34d1a7da3b26052337962078c6891ce81778dfebf20052db68f653058be). In brief, their aim is to make land and housing data easier to find, understand, use and trust. 
@@ -64,8 +64,8 @@ Simply put this is the “Guidance with data standards” option. Technically th
 
 In summary this would, in terms of hosting, be:
 
-•Online guidance for the planner, PINS and the public (including landowners and developers) that is targeted and legible to each user type to go on [www.gov.uk/guidance/plan-making](http://www.gov.uk/guidance/plan-making) (or new URL as appropriate) via the existing Whitehall Publisher process. 
-•Online guidance with examples for technical staff creating and hosting the data files to go on [planning.data.gov.uk](https://github.com/digital-land/plan-making/wiki/planning.data.gov.uk). Formalising their specification for the standards needed in targeted areas, see [Specifications](https://digital-land.github.io/specification/specification/).
+* Online guidance for the planner, PINS and the public (including landowners and developers) that is targeted and legible to each user type to go on [www.gov.uk/guidance/plan-making](http://www.gov.uk/guidance/plan-making) (or new URL as appropriate) via the existing Whitehall Publisher process. 
+* Online guidance with examples for technical staff creating and hosting the data files to go on [planning.data.gov.uk](https://github.com/digital-land/plan-making/wiki/planning.data.gov.uk). Formalising their specification for the standards needed in targeted areas, see [Specifications](https://digital-land.github.io/specification/specification/).
 
 The guidance and data standards form the backbone of all the options.
 
@@ -75,27 +75,26 @@ Figure 2 - Federated 1
 
 **Technical Implications**
 
-•Puts all the technical onus on the LPAs to create their data files.
-o	This may exclude a lot of lower skilled/resourced LPAs.
-•Puts all the design onus on the LPAs for displaying their visualisations.
-•Puts all the technical and design onus on the LPAs for running processes.
-•Less development time required centrally by DLUHC, i.e. no tools provided.
+* Puts all the technical onus on the LPAs to create their data files. (This may exclude a lot of lower skilled/resourced LPAs.)
+* Puts all the design onus on the LPAs for displaying their visualisations.
+* Puts all the technical and design onus on the LPAs for running processes.
+* Less development time required centrally by DLUHC, i.e. no tools provided.
 
 **Policy Implications**
 
-•Simple requirement on policy to indicate data file requirement including enforced update periods.
-•Least restriction on innovation for those already using other technology.
+* Simple requirement on policy to indicate data file requirement including enforced update periods.
+* Least restriction on innovation for those already using other technology.
 
 **User Implications**
 
-•Might cause a lot of back and forth with respect to data correction and feedback.
+* Might cause a lot of back and forth with respect to data correction and feedback.
 
 **Cost Implications**
 
-•No additional costs associated to DLUHC hosting as it would be re-using existing infrastructure.
-•No development costs for DLUHC outside of content design.
-•May increase costs of LPAs due to the need to independently create and maintain data.
-•No additional cost associated with LPA hosting as it would be re-using existing infrastructure.
+* No additional costs associated to DLUHC hosting as it would be re-using existing infrastructure.
+* No development costs for DLUHC outside of content design.
+* May increase costs of LPAs due to the need to independently create and maintain data.
+* No additional cost associated with LPA hosting as it would be re-using existing infrastructure.
 
 ## Option: Federated 2a
 In this option we see the addition of small independent tools provided by DLUHC. These would be intended to help with the creating and maintaining of data files that still must be presented for data collection. 
@@ -108,27 +107,26 @@ Figure 3 - Federated 2a
 
 **Technical Implications**
 
-•Removes some of the technical onus on the LPAs to create their datafiles.
-o	Still might exclude a lot of lower skilled/resourced LPAs.
-•Puts all the design onus on the LPAs for displaying their visualisations.
-•Puts all the technical and design onus on the LPAs for running processes.
-•Some development time required centrally by DLUHC, i.e. to develop tools provided. 
+* Removes some of the technical onus on the LPAs to create their datafiles. (Still might exclude a lot of lower skilled/resourced LPAs.)
+* Puts all the design onus on the LPAs for displaying their visualisations.
+* Puts all the technical and design onus on the LPAs for running processes.
+* Some development time required centrally by DLUHC, i.e. to develop tools provided. 
 
 **Policy Implications**
 
-•Simple requirement on policy to indicate data file requirement including enforced update periods.
-•Still no restriction on innovation for those already using other technology.
+* Simple requirement on policy to indicate data file requirement including enforced update periods.
+* Still no restriction on innovation for those already using other technology.
 
 **User Implications**
 
-•Reduces room for error with data and thus less back and forth with planning data.
+* Reduces room for error with data and thus less back and forth with planning data.
 
 **Cost Implications**
 
-•In terms of hosting, there is no additional cost to DLUHC as public repositories are free on GitHub.
-•Tool development and maintenance cost required by DLUHC.
-•Improved cost on Federated 1 for LPAs, due to less technical knowledge required and less time spent on the data feedback process.
-•No additional cost associated with LPA hosting as it would be re-using existing infrastructure.
+* In terms of hosting, there is no additional cost to DLUHC as public repositories are free on GitHub.
+* Tool development and maintenance cost required by DLUHC.
+* Improved cost on Federated 1 for LPAs, due to less technical knowledge required and less time spent on the data feedback process.
+* No additional cost associated with LPA hosting as it would be re-using existing infrastructure.
 
 ## Option: Federated 2b
 This option bares a resemblance to Federated 2a (hence the a and b nature of the numbering), but instead of small code-based tools, or even as well as, small independent web-based services would be provided and hosted by DLUHC. The difference here is instead of a code-based tool for generating or validating the data file, a web form is provided for creating and export the file(s) needed for data collection. 
@@ -141,26 +139,26 @@ Figure 4 – Federated 2b
 
 **Technical Implications**
 
-•Removes all the technical onus on the LPAs to create their datafiles. Thus includes more LPAs.
-•All the design onus is still on the LPAs for displaying their visualisations.
-•All the technical and design onus is still on the LPAs for running processes.
-•Slightly more development time required centrally by DLUHC, i.e. to develop service pages provided.
+* Removes all the technical onus on the LPAs to create their datafiles. Thus includes more LPAs.
+* All the design onus is still on the LPAs for displaying their visualisations.
+* All the technical and design onus is still on the LPAs for running processes.
+* Slightly more development time required centrally by DLUHC, i.e. to develop service pages provided.
 
 **Policy Implications**
 
-•Simple requirement on policy to indicate data file requirement including enforced update periods.
-•Still no restriction on innovation for those already using other technology.
+* Simple requirement on policy to indicate data file requirement including enforced update periods.
+* Still no restriction on innovation for those already using other technology.
 
 **User Implications**
 
-•Further reduces room for error with data and thus less back and forth with planning data.
+* Further reduces room for error with data and thus less back and forth with planning data.
 
 **Cost Implications**
 
-•In terms of hosting, there is no additional cost to DLUHC as serving “Pages” from public repositories is free on GitHub.
-•Tool development and maintenance cost required by DLUHC.
-•Further improved cost on Federated 1 for LPAs, due to much less technical knowledge required and even less time spent on the data feedback process.
-•No additional cost associated with LPA hosting as it would be re-using existing infrastructure.
+* In terms of hosting, there is no additional cost to DLUHC as serving “Pages” from public repositories is free on GitHub.
+* Tool development and maintenance cost required by DLUHC.
+* Further improved cost on Federated 1 for LPAs, due to much less technical knowledge required and even less time spent on the data feedback process.
+* No additional cost associated with LPA hosting as it would be re-using existing infrastructure.
 
 ## Option: Federated 3
 This option introduces more capabilities provided and hosted by DLUHC. Here we are introducing visualisation tools that can be used by LPA along with their generated data files. 
@@ -177,31 +175,30 @@ Figure 5 - Federated 3
 
 **Technical Implications**
 
-•Removes all the technical onus on the LPAs to create their datafiles. 
-•Removes all the design onus on the LPAs for displaying their visualisations.
-o	Some technical knowledge required to follow new instructions – but those familiar with maintaining their websites should have the capabilities.
-o	Thus includes even more LPAs.
-•All the technical and design onus is still on the LPAs for running processes.
-•Increased development time required centrally by DLUHC, i.e. to develop the client-side visualisation tools. 
+* Removes all the technical onus on the LPAs to create their datafiles. 
+* Removes all the design onus on the LPAs for displaying their visualisations. (Some technical knowledge required to follow new instructions – but those familiar with maintaining their websites should have the capabilities.)
+Thus includes even more LPAs.
+* All the technical and design onus is still on the LPAs for running processes.
+* Increased development time required centrally by DLUHC, i.e. to develop the client-side visualisation tools. 
 
 **Policy Implications**
 
-•Simple requirement on policy to indicate data file requirement including enforced update periods.
-•Requirement could be introduced for exact visualisation standards.
-•Still no restriction on innovation for those already using other technology.
+* Simple requirement on policy to indicate data file requirement including enforced update periods.
+* Requirement could be introduced for exact visualisation standards.
+* Still no restriction on innovation for those already using other technology.
 
 **User Implications**
 
-•Further reduces room for error with data and thus less back and forth with planning data.
-•Makes the visualisations consistent and uniform, e.g. every LPA’s timetable will look the same.
-•LPA Web Teams need to interact with new documentation.
+* Further reduces room for error with data and thus less back and forth with planning data.
+* Makes the visualisations consistent and uniform, e.g. every LPA’s timetable will look the same.
+* LPA Web Teams need to interact with new documentation.
 
 **Cost Implications**
 
-•In terms of hosting, there is no additional cost to DLUHC as serving visualisations from a CDN connected to public repositories is free.
-•Increased development and maintenance cost required by DLUHC.
-•Decreased cost on Federated 2b for LPAs, due to much less design required and even less time spent on the data feedback process.
-•No additional cost associated with LPA hosting as it would be re-using existing infrastructure.
+* In terms of hosting, there is no additional cost to DLUHC as serving visualisations from a CDN connected to public repositories is free.
+* Increased development and maintenance cost required by DLUHC.
+* Decreased cost on Federated 2b for LPAs, due to much less design required and even less time spent on the data feedback process.
+* No additional cost associated with LPA hosting as it would be re-using existing infrastructure.
 
 ## Option: Federated 4
 This option introduces the next set of capabilities: processing tools. 
@@ -218,34 +215,33 @@ Figure 6 - Federated 4
 
 **Technical Implications**
 
-•Removes all the technical onus on the LPAs to create their datafiles. 
-•Removes all the design onus on the LPAs for displaying their visualisations.
-o	Some technical knowledge required to follow new instructions – but those familiar with maintaining their websites should have the capabilities.
-o	Thus includes even more LPAs.
-•Removes all the design onus on the LPAs for running processes.
-o	Some technical knowledge required to follow new instructions – but those familiar with maintaining their websites should have the capabilities.
-o	Thus includes even more LPAs if they are familiar with cloud services.
-•Increased development time required centrally by DLUHC, i.e. to develop the client-side processing tools and write documentation. 
-•Many of the component pieces could be built on open platforms where the data would also be open - BUT if there is any personal data (e.g. site submission contact details) then data at this stage must be securely hosted on the LPA owned data store.
+* Removes all the technical onus on the LPAs to create their datafiles. 
+* Removes all the design onus on the LPAs for displaying their visualisations.
+(Some technical knowledge required to follow new instructions – but those familiar with maintaining their websites should have the capabilities.)
+Thus includes even more LPAs.
+* Removes all the design onus on the LPAs for running processes.
+(Some technical knowledge required to follow new instructions – but those familiar with maintaining their websites should have the capabilities.) Thus includes even more LPAs if they are familiar with cloud services.
+* Increased development time required centrally by DLUHC, i.e. to develop the client-side processing tools and write documentation. 
+* Many of the component pieces could be built on open platforms where the data would also be open - BUT if there is any personal data (e.g. site submission contact details) then data at this stage must be securely hosted on the LPA owned data store.
 
 **Policy Implications**
 
-•Simple requirement on policy to indicate data file requirement including enforced update periods.
-•Requirements could be introduced for exact visualisation standards, or at the very least, recommended standards and exemplars.
-•Requirements could be introduced for exact process standards, or at the very least, recommended standards and exemplars.
+* Simple requirement on policy to indicate data file requirement including enforced update periods.
+* Requirements could be introduced for exact visualisation standards, or at the very least, recommended standards and exemplars.
+* Requirements could be introduced for exact process standards, or at the very least, recommended standards and exemplars.
 
 **User Implications**
 
-•Further reduces room for error with data and thus less back and forth with planning data.
-•Makes both visualisations and process consistent and uniform, e.g. every LPA’s Site Suggestions system will look the same.
-•LPA Web Teams need to interact with new documentation.
+* Further reduces room for error with data and thus less back and forth with planning data.
+* Makes both visualisations and process consistent and uniform, e.g. every LPA’s Site Suggestions system will look the same.
+* LPA Web Teams need to interact with new documentation.
 
 **Cost Implications**
 
-•In terms of hosting, there is no additional cost to DLUHC as serving visualisations from a CDN connected to public repositories is free.
-•Increased development and maintenance cost required by DLUHC.
-•Decreased cost on Federated 3 for LPAs, due to much less design required both visually and for processes and even less time spent on the data feedback process as lots of it is self-contained.
-•There could be some initial small additional costs for some LPAs, but most could re-use existing infrastructure.
+* In terms of hosting, there is no additional cost to DLUHC as serving visualisations from a CDN connected to public repositories is free.
+* Increased development and maintenance cost required by DLUHC.
+* Decreased cost on Federated 3 for LPAs, due to much less design required both visually and for processes and even less time spent on the data feedback process as lots of it is self-contained.
+* There could be some initial small additional costs for some LPAs, but most could re-use existing infrastructure.
 
 ## Option: Hybrid 1
 This option is essentially the same as Federated 4, but DLUHC hosts the cloud storage and server-side functionality. 
@@ -261,35 +257,34 @@ Figure 7 - Hybrid 1
 
 **Technical Implications**
 
-•Removes all the technical onus on the LPAs to create their datafiles. 
-•Removes all the design onus on the LPAs for displaying their visualisations.
-o	Some technical knowledge required to follow new instructions – but those familiar with maintaining their websites should have the capabilities.
-o	Thus includes even more LPAs.
-•Removes all the design onus on the LPAs for running processes.
-o	Some technical knowledge required to follow new instructions – but those familiar with maintaining their websites should have the capabilities.
-o	Thus includes even more LPAs then Federated 4 as no knowledge of cloud services is required.
-•No increased development time required centrally by DLUHC, just the requirement varies slightly. 
-•Many of the component pieces could be built on open platforms where the data would also be open - BUT if there is any personal data (e.g. site submission contact details) then data at this stage must be securely hosted on the DLUHC owned data store.
+* Removes all the technical onus on the LPAs to create their datafiles. 
+* Removes all the design onus on the LPAs for displaying their visualisations.
+(Some technical knowledge required to follow new instructions – but those familiar with maintaining their websites should have the capabilities.) Thus includes even more LPAs.
+* Removes all the design onus on the LPAs for running processes.
+(Some technical knowledge required to follow new instructions – but those familiar with maintaining their websites should have the capabilities.)
+Thus includes even more LPAs then Federated 4 as no knowledge of cloud services is required.
+* No increased development time required centrally by DLUHC, just the requirement varies slightly. 
+* Many of the component pieces could be built on open platforms where the data would also be open - BUT if there is any personal data (e.g. site submission contact details) then data at this stage must be securely hosted on the DLUHC owned data store.
 
 **Policy Implications**
 
-•Simple requirement on policy to indicate data file requirement including enforced update periods.
-•Requirements could be introduced for exact visualisation standards, or at the very least, recommended standards and exemplars.
-•Requirements could be introduced for exact process standards, or at the very least, recommended standards and exemplars.
+* Simple requirement on policy to indicate data file requirement including enforced update periods.
+* Requirements could be introduced for exact visualisation standards, or at the very least, recommended standards and exemplars.
+* Requirements could be introduced for exact process standards, or at the very least, recommended standards and exemplars.
 
 
 **User Implications**
 
-•Removes room for error with data as it is all held centrally.
-•Makes both visualisations and process consistent and uniform, e.g. every LPA’s Site Suggestions system will look the same.
-•LPA Web Teams need to interact with new documentation, but less so than with Federated 4.
+* Removes room for error with data as it is all held centrally.
+* Makes both visualisations and process consistent and uniform, e.g. every LPA’s Site Suggestions system will look the same.
+* LPA Web Teams need to interact with new documentation, but less so than with Federated 4.
 
 **Cost Implications**
 
-•In terms of hosting, there is additional cost to DLUHC for the cloud services, but sharing these across LPAs allow for reduced costs for each LPA that uses the service and ultimately once a certain number of LPAs join, the additional cost for the next LPA is negligible.
-•Increased development and maintenance cost required by DLUHC.
-•Decreased cost on Federated 3 for LPAs, due to much less design required both visually and for processes and even less time spent on the data feedback process as lots of it is self-contained.
-•No additional cost associated with LPA hosting as it would be re-using existing infrastructure.
+* In terms of hosting, there is additional cost to DLUHC for the cloud services, but sharing these across LPAs allow for reduced costs for each LPA that uses the service and ultimately once a certain number of LPAs join, the additional cost for the next LPA is negligible.
+* Increased development and maintenance cost required by DLUHC.
+* Decreased cost on Federated 3 for LPAs, due to much less design required both visually and for processes and even less time spent on the data feedback process as lots of it is self-contained.
+* No additional cost associated with LPA hosting as it would be re-using existing infrastructure.
 
  
 ## Option: Federated 5
@@ -305,32 +300,32 @@ Figure 8 - Federated 5
 
 **Technical Implications**
 
-•Removes all the technical onus on the LPAs to create their datafiles. 
-•Removes all the design onus on the LPAs for displaying their visualisations.
-•Removes all the design onus on the LPAs for running processes.
-•Removes most of the technical onus on the LPAs in its entirety, if the installation process is made as simple as possible or if DLUHC operates a “we’ll install if for you” service (this is an even closer steppingstone to hybrid 2).
-o	However, there is a level of technical maintenance required.
-•Thus includes even more LPAs then Federated 4 as there is potentially less instructions and knowledge required.
+* Removes all the technical onus on the LPAs to create their datafiles. 
+* Removes all the design onus on the LPAs for displaying their visualisations.
+* Removes all the design onus on the LPAs for running processes.
+* Removes most of the technical onus on the LPAs in its entirety, if the installation process is made as simple as possible or if DLUHC operates a “we’ll install if for you” service (this is an even closer steppingstone to hybrid 2).
+(However, there is a level of technical maintenance required.)
+* Thus includes even more LPAs then Federated 4 as there is potentially less instructions and knowledge required.
 
 **Policy Implications**
 
-•Simple requirement on policy to indicate data file requirement including enforced update periods.
-•Requirements could be introduced for exact visualisation standards, or at the very least, recommended standards and exemplars.
-•Requirements could be introduced for exact process standards, or at the very least, recommended standards and exemplars.
-•However, these recommendations could absolutely be made more straightforward given that the platform would be self-contained, and data would not need to move in and out of separate services.
+* Simple requirement on policy to indicate data file requirement including enforced update periods.
+* Requirements could be introduced for exact visualisation standards, or at the very least, recommended standards and exemplars.
+* Requirements could be introduced for exact process standards, or at the very least, recommended standards and exemplars.
+* However, these recommendations could absolutely be made more straightforward given that the platform would be self-contained, and data would not need to move in and out of separate services.
 
 **User Implications**
 
-•Removes room for error with data as it is all coherently held in one place for each LPA.
-•Makes both visualisations and process consistent and uniform, e.g. every LPA’s Site Suggestions system will look the same.
-•LPA Web Teams need to interact with new documentation, but less so than with Federated 4 and Hybrid 1.
+* Removes room for error with data as it is all coherently held in one place for each LPA.
+* Makes both visualisations and process consistent and uniform, e.g. every LPA’s Site Suggestions system will look the same.
+* LPA Web Teams need to interact with new documentation, but less so than with Federated 4 and Hybrid 1.
 
 **Cost Implications**
 
-•In terms of hosting, there is no additional cost to DLUHC for the cloud services and can fall back to operating everything in free tiers (if necessary).
-•Increased development and maintenance cost required by DLUHC.
-•Decreased cost on Federated 4 and Hybrid 1 for design, process and maintenance.
-•There could be increased additional cost associated with LPA hosting as it may not be re-using existing infrastructure, e.g. if they don’t already have LocalGov Drupal but we recommended that they do, or if it was just a new platform then it would need cloud services like LocalGov Drupal also does.
+* In terms of hosting, there is no additional cost to DLUHC for the cloud services and can fall back to operating everything in free tiers (if necessary).
+* Increased development and maintenance cost required by DLUHC.
+* Decreased cost on Federated 4 and Hybrid 1 for design, process and maintenance.
+* There could be increased additional cost associated with LPA hosting as it may not be re-using existing infrastructure, e.g. if they don’t already have LocalGov Drupal but we recommended that they do, or if it was just a new platform then it would need cloud services like LocalGov Drupal also does.
 
 ## Option: Hybrid 2
 This option is a halfway house between Federated 5 and Centralised. This is because here DLUHC presents the platform as a “one stop shop” where all the services reside but ultimately the data, and potentially all visualisations, are still publishable output artefacts that would be presented by LPAs on their own websites. 
@@ -343,29 +338,29 @@ Figure 9 - Hybrid 2
 
 **Technical Implications**
 
-•Removes all the technical onus completely. 
-•Removes all the design onus on the LPAs for displaying their visualisations.
-•Removes all the design onus on the LPAs for running processes.
-•Thus includes even more LPAs than all previous options as there is no technical instructions to follow – just built in services for creating and publishing.
+* Removes all the technical onus completely. 
+* Removes all the design onus on the LPAs for displaying their visualisations.
+* Removes all the design onus on the LPAs for running processes.
+* Thus includes even more LPAs than all previous options as there is no technical instructions to follow – just built in services for creating and publishing.
 
 **Policy Implications**
 
-•Simple requirement on policy to indicate data file requirement including enforced update periods.
-•Requirements could be introduced for exact visualisation standards, or at the very least, recommended standards and exemplars.
-•Requirements could be introduced for exact process standards, or at the very least, recommended standards and exemplars.
-•However, these recommendations could absolutely be made more straightforward given that the platform would be self-contained, and data would not need to move in and out of separate services.
+* Simple requirement on policy to indicate data file requirement including enforced update periods.
+* Requirements could be introduced for exact visualisation standards, or at the very least, recommended standards and exemplars.
+* Requirements could be introduced for exact process standards, or at the very least, recommended standards and exemplars.
+* However, these recommendations could absolutely be made more straightforward given that the platform would be self-contained, and data would not need to move in and out of separate services.
 
 **User Implications**
 
-•Removes room for error with data as it is all coherently held in one place for each LPA.
-•Makes both visualisations and process consistent and uniform, e.g. every LPA’s Site Suggestions system will look the same.
-•LPA Web Teams would only need to provide the appropriate credentials to allow publishing to their sites.
+* Removes room for error with data as it is all coherently held in one place for each LPA.
+* Makes both visualisations and process consistent and uniform, e.g. every LPA’s Site Suggestions system will look the same.
+* LPA Web Teams would only need to provide the appropriate credentials to allow publishing to their sites.
 
 **Cost Implications**
 
-•In terms of hosting, there is additional cost to DLUHC for the cloud services, but only slight in excess of Hybrid 1. 
-•Further increased development and maintenance cost required by DLUHC, esp. to support publishing functionality.
-•Removes cost on LPAs compared to Federated 4, Federated 5 and Hybrid 1 for design, process and maintenance.
+* In terms of hosting, there is additional cost to DLUHC for the cloud services, but only slight in excess of Hybrid 1.
+* Further increased development and maintenance cost required by DLUHC, esp. to support publishing functionality.
+* Removes cost on LPAs compared to Federated 4, Federated 5 and Hybrid 1 for design, process and maintenance.
  
 ## Option: Centralised
 As mentioned in previous documents this could be called “Digital Local Plans as a Platform”. 
@@ -380,28 +375,28 @@ Figure 10 - Centralised
 
 **Technical Implications**
 
-•Given the existence of the Planning Data Platform, this is a viable solution for the future.
-•However, there are likely many steppingstones that can be taken before reaching its full potential, i.e. all the other options above. 
-•It would also be worth considering the existing PropTech market’s software and how that may be used in conjunction with the set of services provided by DLUHC on the platform. They would have to update their systems heavily in order integrate with the central platform.
-•This platform would also need to follow Technical Design Authority processes and constraints over code base, modules used, security implementations, pen testing etc.
-•This is a time-consuming process and may preclude any small independent services being produced to help in the meantime (as all resource would be required to work on the central platform).
+* Given the existence of the Planning Data Platform, this is a viable solution for the future.
+* However, there are likely many steppingstones that can be taken before reaching its full potential, i.e. all the other options above. 
+* It would also be worth considering the existing PropTech market’s software and how that may be used in conjunction with the set of services provided by DLUHC on the platform. They would have to update their systems heavily in order integrate with the central platform.
+* This platform would also need to follow Technical Design Authority processes and constraints over code base, modules used, security implementations, pen testing etc.
+* This is a time-consuming process and may preclude any small independent services being produced to help in the meantime (as all resource would be required to work on the central platform).
 
 **Policy Implications**
 
-•Policy would have to stipulate that everything had to go through this central platform. 
-•Increased liability/risk on DLUHC of holding all the data and maintaining the processes.
-•Political risk of being seen as too prescriptive. 
+* Policy would have to stipulate that everything had to go through this central platform. 
+* Increased liability/risk on DLUHC of holding all the data and maintaining the processes.
+* Political risk of being seen as too prescriptive. 
 
 **User Implications**
 
-•Makes everything uniform and consistent but restricts individualism between LPAs.
-•Disincentivises those wanting to be innovative.
+* Makes everything uniform and consistent but restricts individualism between LPAs.
+* Disincentivises those wanting to be innovative.
 
 **Cost Implications**
 
-•All development and hosting will fall to DLUHC to fund. 
-•Complete removes all technical, design, and hosting costs from LPAs.
-•Everyone would have to be trained to use the new platform.
+* All development and hosting will fall to DLUHC to fund. 
+* Complete removes all technical, design, and hosting costs from LPAs.
+* Everyone would have to be trained to use the new platform.
 
 # Summary 
 The intent of the above options is to give a generalised view on technical, policy, user and cost implications. In practice, each service or sub-service may be wanting to use a particular option depending on the circumstances and the research in each area.
@@ -419,24 +414,24 @@ Vertical slices of the whole Local Plans service can be achieved through compone
 # Conclusions
 Each of the options above has its own merits. If we want to take out several categories discussed throughout the document in terms of best to worst, we might use the following.
 
-•DLUHC Cost: 
-o	More cost to DLUHC being Worst; less cost Best.
-•DLUHC Technical Complexity: 
-o	More complexity to DLUHC being Worst; less being Best.
-•LPA Cost:
-o	More cost to LPA being Worst; less cost Best.
-•LPA Technical Complexity:
-o	More complexity to LPA being Worst; less being Best.
-•LPA Inclusivity:
-o	Including more LPAs being Best, including less being Worst.
-•LPA Freedom:
-o	Allowing more freedom for design of presentation and process is Best; less freedom Worst.
-•Presentation Consistency:
-o	Presenting data in a more consistent way to the end user is Best; less consistency is Worst.
-•Process Consistency:
-o	Processing data, timelines and step-by-steps in a more consistent way to the end user is Best; less consistency is Worst.
-•PropTech Inclusivity:
-o	Including more PropTech innovation being Best, including less being Worst.
+* DLUHC Cost: 
+More cost to DLUHC being Worst; less cost Best.
+* DLUHC Technical Complexity: 
+More complexity to DLUHC being Worst; less being Best.
+* LPA Cost:
+More cost to LPA being Worst; less cost Best.
+* LPA Technical Complexity:
+More complexity to LPA being Worst; less being Best.
+* LPA Inclusivity:
+Including more LPAs being Best, including less being Worst.
+* LPA Freedom:
+Allowing more freedom for design of presentation and process is Best; less freedom Worst.
+* Presentation Consistency:
+Presenting data in a more consistent way to the end user is Best; less consistency is Worst.
+* Process Consistency:
+Processing data, timelines and step-by-steps in a more consistent way to the end user is Best; less consistency is Worst.
+* PropTech Inclusivity:
+Including more PropTech innovation being Best, including less being Worst.
 
 This gives us the following table.
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -1181,24 +1176,21 @@ Centralised | Worst | Worst | Best | Best | Best | Worst | Best | Best | Worst
 
 This table is here just to provide a discussion point and doesn’t necessarily provide a direct answer to questions such as:
 
-•Which option is most likely to achieve my goals?
-•What is the best course of action?
-•Which option is most beneficial?
+* Which option is most likely to achieve my goals?
+* What is the best course of action?
+* Which option is most beneficial?
 
 However, it’s important to remember that given each option really does build upon the previous there is flexibility around the approach for each given service, sub-service or product. There are also several observations which can help us answer those sorts of questions above.
 
 **Observations:**
 
-•Low DLUHC cost options are good while DLUHC itself has low digital capability readily available. There are a lot of different services we can prototype using F2a, F2b and F3 as the basic approaches.
-•In simple terms, F4, F5, and H1 are best as they contain the least red and in the grander scheme provide the most flexibility, i.e.
-o	they don’t step on the toes of tools and processes that LPA are currently using or may want to use,
-o	but still provide tools and processes that raise the floor for low digital maturity LPAs.
-•While it might be appropriate to aim for F4 due to the cost sharing between DLUHC and LPAs, the jump up in lowering the technical complexity for LPA in H1 is substantial.
-o	It also means that changes locally remain just to individual websites and do not require any additional services which may hike the price of change requests for those in long-running contracts with third parties.
-•User research has shown a less favourable opinion on the self-hosted platforms as suggested in F5 due to the overhead of maintenance at LPAs over and above their normal services.
-•Individual LPA IT Policy may come into play in all the options excluding Centralised.
-•Opting for a fully centralised approach would rule out many of the other options and would incur significant DLUHC costs and require hiring and setting up a team. At this stage of the work, we would not recommend this option because the benefits that this approach could bring do not yet justify the costs and narrowing down the other options.
-•More co-design work is needed with LPAs in the next phase of activity to build out the benefits of some of these approaches.
+* Low DLUHC cost options are good while DLUHC itself has low digital capability readily available. There are a lot of different services we can prototype using F2a, F2b and F3 as the basic approaches.
+* In simple terms, F4, F5, and H1 are best as they contain the least red and in the grander scheme provide the most flexibility, i.e. they don’t step on the toes of tools and processes that LPA are currently using or may want to use, but still provide tools and processes that raise the floor for low digital maturity LPAs.
+* While it might be appropriate to aim for F4 due to the cost sharing between DLUHC and LPAs, the jump up in lowering the technical complexity for LPA in H1 is substantial. It also means that changes locally remain just to individual websites and do not require any additional services which may hike the price of change requests for those in long-running contracts with third parties.
+* User research has shown a less favourable opinion on the self-hosted platforms as suggested in F5 due to the overhead of maintenance at LPAs over and above their normal services.
+* Individual LPA IT Policy may come into play in all the options excluding Centralised.
+* Opting for a fully centralised approach would rule out many of the other options and would incur significant DLUHC costs and require hiring and setting up a team. At this stage of the work, we would not recommend this option because the benefits that this approach could bring do not yet justify the costs and narrowing down the other options.
+* More co-design work is needed with LPAs in the next phase of activity to build out the benefits of some of these approaches.
 
 
 
