@@ -434,6 +434,7 @@ Processing data, timelines and step-by-steps in a more consistent way to the end
 Including more PropTech innovation being Best, including less being Worst.
 
 This gives us the following table.
+
 ![image](https://github.com/digital-land/plan-making/assets/93914515/a8984e25-7d1b-4807-845c-5d2a01ac5b20)
 
 
