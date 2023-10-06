@@ -1,5 +1,5 @@
 # Introduction 
-This document intends to provide an overview of hosting options for consideration when looking at services or sub-services as part of the ongoing Local Plan based discoveries, alphas and betas. 
+This document intends to provide an overview of hosting scenarios for consideration when looking at services or sub-services as part of the ongoing Local Plan based discoveries, alphas and betas. 
 
 ## Disclaimer 
 This document is open to change. It is a work-in-progress and could be built up over time to become more robust pending further research.
@@ -7,19 +7,19 @@ This document is open to change. It is a work-in-progress and could be built up 
 # Background
 There is existing [guidance for plan making](https://mcas-proxyweb.mcas.ms/certificate-checker?login=false&originalUrl=https%3A%2F%2Fwww.gov.uk.mcas.ms%2Fguidance%2Fplan-making%3FMcasTsid%3D20892&McasCSRF=b9fbf34d1a7da3b26052337962078c6891ce81778dfebf20052db68f653058be), however, there is currently no existing centrally based tools to assist plan makers with production and publication of their local plans. 
  
-The [original research](https://mcas-proxyweb.mcas.ms/certificate-checker?login=false&originalUrl=https%3A%2F%2Fdocs.google.com.mcas.ms%2Fpresentation%2Fu%2F0%2Fd%2F111e1LIZfljAZPk4NdNZdJl1vQqRHYGd7Xy0N_SjTeR0%2Fedit%3FMcasTsid%3D20892&McasCSRF=b9fbf34d1a7da3b26052337962078c6891ce81778dfebf20052db68f653058be%22%20\t%20%22_blank&McasTsid=20892) considered the increasing fidelity and complexity of the digital local plan product format. There are several prototypes that only demonstrate the viewing possibilities, given the local plan has already been written and the data provided to DLUHC, and doesn’t consider any of the plan-making processes.  
+The [original research](https://mcas-proxyweb.mcas.ms/certificate-checker?login=false&originalUrl=https%3A%2F%2Fdocs.google.com.mcas.ms%2Fpresentation%2Fu%2F0%2Fd%2F111e1LIZfljAZPk4NdNZdJl1vQqRHYGd7Xy0N_SjTeR0%2Fedit%3FMcasTsid%3D20892&McasCSRF=b9fbf34d1a7da3b26052337962078c6891ce81778dfebf20052db68f653058be%22%20\t%20%22_blank&McasTsid=20892) considered the increasing fidelity and complexity of the digital local plan product format. There are several prototypes that visualise the data after the process is complete, but none that consider the plan-making processes required to get that data in the first place. 
  
 The new team have been researching, discovering, prioritising and designing new ways that DLUHC can help LPAs, PINs and the wider community (developers/landowners/general public) with the plan-making process.
 
 As part of the research included looking at existing offerings from DLUHC, there is also some background on Planning Data Platform, Plan X and LocalGov Drupal below.
 
 ## Conceptual Solution Overview  
-A previous document titled “Conceptual Solution Overview” first introduced some of the options at a higher level. 
+A previous document titled “Conceptual Solution Overview” first introduced some of the hosting concepts at a higher level. 
 
-This previous document was then expanded upon in more detail using detailed diagrams (context and container). These can be found as image file in SharePoint.
+This previous document was then expanded upon in more detail using detailed diagrams (context and container). These can be found as image files in SharePoint.
 
 ## Proof of Concepts in SOW13 and SOW14
-As part of the work conducted under statements of work for Selecting and Publicising Sites (SOW13) and Constructing Components of a Local Plan (SOW14), several Proof of Concepts (PoCs) have been developed. There were some important factors with regards to hosting options that were demonstrated in these PoCs: 
+As part of the work conducted under statements of work for Selecting and Publicising Sites (SOW13) and Constructing Components of a Local Plan (SOW14), several Proof of Concepts (PoCs) have been developed. There were some important factors with regards to hosting scenarios that were demonstrated in these PoCs: 
 
 * Validating that a hybrid or federated approach (utilising data standards as the communication between different elements of the overall architecture) can be successfully implemented/hosted by LPAs and accessed by DLUHC.
 * Demonstrating that simple instructions could be followed by a planner and their web team and used as part of an end-to-end process to create content for the LPA website.
@@ -43,8 +43,14 @@ Once a planning authority is registered, they get “a single point of access fo
 
 In brief, it is a self-hosted CMS (Content Management System) and an [open-source](https://en.wikipedia.org/wiki/Open_source) project. It has its own [documentation](https://docs.localgovdrupal.org/) for developers and content designers.
  
-# Hosting Options
-There are several hosting options, and they all fall under the banner of either federated, centralised or hybrid.
+# Hosting Scenarios
+Updated Local Plan policies, requirements and online support will be introduced in the coming years, with aim to help make the process of creating and using Local Plans simpler, faster and more accessible, for all parties involved. 
+ 
+To support the whole user base with these changes, we have been investigating opportunities to utilise the most effective technical and digital solutions to ensure guidance, templates, tools, supporting data and general support effectively improve the end-to-end NLP Journey.
+
+Here we aim to discuss architectural patterns in the form of hosting scenarios that can be used to provide some perspective on the art of the possible. These possibilities can then be useful for consideration when looking at individual services or sub-services as part of the ongoing Local Plan based discoveries, alphas and betas.
+
+There are several hosting scenarios, and they all fall under the banner of either federated, centralised or hybrid.
 
 **Federated**: Using a federated architecture pattern that allows data and its processing to be organised and held by each individual LPA but uses standards for interoperability and information sharing designed by DLUHC.
 
@@ -52,22 +58,21 @@ There are several hosting options, and they all fall under the banner of either 
 
 **Hybrid**: Using a mixture of mostly federated architecture, but where some of the resources and data is controlled centrally by DLUHC (or a third party) on behalf of all the LPAs.
 
-Each option is accompanied by a diagram and uses the following key to demonstrate “as-is”, “added in a previous option” and “new to this option” items. Thus, indicating how moving through options replaces more and more of the as-is parts.
+Each scenario is accompanied by a diagram and uses the following key to demonstrate “as-is”, “added in a previous option” and “new to this option” items. Thus, indicating how moving through scenarios replaces more and more of the as-is parts.
 
 ![image](https://github.com/digital-land/plan-making/assets/93914515/b217c0e1-4d3f-46c2-9eb0-e0df990f16a8)
 
-Figure 1 - Options Diagram Key
-
+Figure 1 - Scenarios Diagram Key
  
-## Option: Federated 1
-Simply put this is the “Guidance with data standards” option. Technically this is building on what currently exists in terms of hosting and is very much like continuing the as-is option: DLUHC provided guidance and data standards with planning data collection. 
+## Scenario: Federated 1
+Simply put this is the “Guidance with data standards” scenario. Technically this is building on what currently exists in terms of hosting and is very much like continuing the as-is scenario: DLUHC provided guidance and data standards with planning data collection. 
 
 In summary this would, in terms of hosting, be:
 
 * Online guidance for the planner, PINS and the public (including landowners and developers) that is targeted and legible to each user type to go on [www.gov.uk/guidance/plan-making](http://www.gov.uk/guidance/plan-making) (or new URL as appropriate) via the existing Whitehall Publisher process. 
 * Online guidance with examples for technical staff creating and hosting the data files to go on [planning.data.gov.uk](https://github.com/digital-land/plan-making/wiki/planning.data.gov.uk). Formalising their specification for the standards needed in targeted areas, see [Specifications](https://digital-land.github.io/specification/specification/).
 
-The guidance and data standards form the backbone of all the options.
+The guidance (online instructions and examples) and data standards form the backbone of all the scenarios.
 
 ![image](https://github.com/digital-land/plan-making/assets/93914515/a86a1d62-16ac-4478-9866-e64406c279d8)
 
@@ -96,8 +101,8 @@ Figure 2 - Federated 1
 * May increase costs of LPAs due to the need to independently create and maintain data.
 * No additional cost associated with LPA hosting as it would be re-using existing infrastructure.
 
-## Option: Federated 2a
-In this option we see the addition of small independent tools provided by DLUHC. These would be intended to help with the creating and maintaining of data files that still must be presented for data collection. 
+## Scenario: Federated 2a
+In this scenario we see the addition of small independent tools provided by DLUHC. These would be intended to help with the creating and maintaining of data files that still must be presented for data collection. 
 
 In terms of hosting this would likely include downloadable programmatic tools hosted in public repositories on the Digital Land GitHub instance. NB. This is in addition to the guidance hosted in Federated 1 above. This might include tools just simply to help with or establish data standards.
 
@@ -128,8 +133,8 @@ Figure 3 - Federated 2a
 * Improved cost on Federated 1 for LPAs, due to less technical knowledge required and less time spent on the data feedback process.
 * No additional cost associated with LPA hosting as it would be re-using existing infrastructure.
 
-## Option: Federated 2b
-This option bares a resemblance to Federated 2a (hence the a and b nature of the numbering), but instead of small code-based tools, or even as well as, small independent web-based services would be provided and hosted by DLUHC. The difference here is instead of a code-based tool for generating or validating the data file, a web form is provided for creating and export the file(s) needed for data collection. 
+## Scenario: Federated 2b
+This scenario bears a resemblance to Federated 2a (hence the a and b nature of the numbering), but instead of small code-based tools, or even as well as, small independent web-based services would be provided and hosted by DLUHC. The difference here is instead of a code-based tool for generating or validating the data file, a web form is provided for creating and exporting the file(s) needed for data collection. 
 
 In terms of hosting this would likely include small services hosted in public repositories on the Digital Land GitHub instance and served through GitHub Pages. Another option here is to have a separate deployment to a separate website provider, however, this would require more management and potentially some small extra cost. NB. This is in addition to the guidance hosted in Federated 1 above.
 
@@ -160,14 +165,14 @@ Figure 4 – Federated 2b
 * Further improved cost on Federated 1 for LPAs, due to much less technical knowledge required and even less time spent on the data feedback process.
 * No additional cost associated with LPA hosting as it would be re-using existing infrastructure.
 
-## Option: Federated 3
-This option introduces more capabilities provided and hosted by DLUHC. Here we are introducing visualisation tools that can be used by LPA along with their generated data files. 
+## Scenario: Federated 3
+This scenario introduces more capabilities provided and hosted by DLUHC. Here we are introducing visualisation tools that can be used by LPA along with their generated data files. 
 
 These tools are served in the form of client-side code that can be inserted into any web page and thus used on an LPAs website regardless of the CMS or in-house platform the LPA is using. 
 
-A content delivery network (CDN) solution is required for this to work. However, there are multiple options that remain free continuously if connected to a public GitHub repository.
+A content delivery network (CDN) solution is required for this to work. However, there are multiple options that remain free continuously if connected to a public GitHub repository. Introducing a CDN also means that a component can be deployed to a location (URL) once, and then updated for new functionality that the LPAs receive quickly and efficiently, often without the need to change their own code.
 
-More detailed documentation with instructions is required over and above that proposed in backbone guidance and data standards – however, it could be hosted alongside either and thus incurs not additional hosting cost.
+More detailed documentation with instructions is required over and above that proposed in backbone guidance and data standards – however, it could be hosted alongside either and thus incurs no additional hosting cost.
 
 ![image](https://github.com/digital-land/plan-making/assets/93914515/a6b34466-d709-4d54-b162-2c57e6e15815)
 
@@ -200,14 +205,14 @@ Thus includes even more LPAs.
 * Decreased cost on Federated 2b for LPAs, due to much less design required and even less time spent on the data feedback process.
 * No additional cost associated with LPA hosting as it would be re-using existing infrastructure.
 
-## Option: Federated 4
-This option introduces the next set of capabilities: processing tools. 
+## Scenario: Federated 4
+This scenario introduces the next set of capabilities: processing tools. 
 
 Generally, some of the processing tools require more than just client-side code like the visualisations in Federated 3 above. In other words, some form of storage and/or server-side functionality is required in order to operate effectively. 
 
 This does come down to individual service requirements, e.g. only storage is required to collect site submissions, but if there is a requirement to update previously submitted submissions then a serverless function may be required to do some authentication.
 
-As with Federated 3 above, more detailed documentation with instructions is required over and above that proposed in backbone guidance and data standards – however, it could be hosted alongside either and thus incurs not additional hosting cost.
+As with Federated 3 above, more detailed documentation with instructions is required over and above that proposed in backbone guidance and data standards – however, it could be hosted alongside either and thus incurs no additional hosting cost.
 
 ![image](https://github.com/digital-land/plan-making/assets/93914515/94346380-7468-4b68-8a66-f504aed8cb65)
 
@@ -243,8 +248,8 @@ Thus includes even more LPAs.
 * Decreased cost on Federated 3 for LPAs, due to much less design required both visually and for processes and even less time spent on the data feedback process as lots of it is self-contained.
 * There could be some initial small additional costs for some LPAs, but most could re-use existing infrastructure.
 
-## Option: Hybrid 1
-This option is essentially the same as Federated 4, but DLUHC hosts the cloud storage and server-side functionality. 
+## Scenario: Hybrid 1
+This scenario is essentially the same as Federated 4, but DLUHC hosts the cloud storage and server-side functionality. 
 
 The process tools would need to include a registration process for authorisation and filtering of the data storage. 
 
@@ -287,12 +292,12 @@ Thus includes even more LPAs then Federated 4 as no knowledge of cloud services 
 * No additional cost associated with LPA hosting as it would be re-using existing infrastructure.
 
  
-## Option: Federated 5
-This option takes all the service(s) and wraps them up into what is called a self-hosted platform. This means that each individual LPA completely hosts all the functionality and resources required. 
+## Scenario: Federated 5
+This scenario takes all the service(s) and wraps them up into what is called a self-hosted platform. This means that each individual LPA completely hosts all the functionality and resources required. 
 
 However, the platform itself is developed and moderated (esp. in terms of it being open source) by DLUHC. 
 
-This is like the way LocalGov Drupal operates, and it would even be an option to develop the services as part of the LocalGov Drupal library of tools. There are two options even for this, develop wholly Drupal only Custom Modules, or build wrappers for the tools created in the previous Federated options. Building wrappers means that the tools hosted in CDNs mentioned above would still be available to other CMSs and in-house development but the recommendation for low capability LPAs would be to use the Drupal. However, these tools would also work without the wrappers so developing wrapper might not be necessary if there are good instructions.
+This is like the way LocalGov Drupal operates, and it would even be an option to develop the services as part of the LocalGov Drupal library of tools. There are two options even for this, develop wholly Drupal only Custom Modules, or build wrappers for the tools created in the previous Federated scenarios. Building wrappers means that the tools hosted in CDNs mentioned above would still be available to other CMSs and in-house development but the recommendation for low capability LPAs would be to use Drupal. However, these tools would also work without the wrappers so developing a wrapper might not be necessary if there are good instructions
 
 ![image](https://github.com/digital-land/plan-making/assets/93914515/3beefc08-867f-42a5-ba19-c4263aadb060)
 
@@ -327,10 +332,10 @@ Figure 8 - Federated 5
 * Decreased cost on Federated 4 and Hybrid 1 for design, process and maintenance.
 * There could be increased additional cost associated with LPA hosting as it may not be re-using existing infrastructure, e.g. if they don’t already have LocalGov Drupal but we recommended that they do, or if it was just a new platform then it would need cloud services like LocalGov Drupal also does.
 
-## Option: Hybrid 2
-This option is a halfway house between Federated 5 and Centralised. This is because here DLUHC presents the platform as a “one stop shop” where all the services reside but ultimately the data, and potentially all visualisations, are still publishable output artefacts that would be presented by LPAs on their own websites. 
+## Scenario: Hybrid 2
+This scenario is a halfway house between Federated 5 and Centralised. This is because here DLUHC presents the platform as a “one stop shop” where all the services reside but ultimately the data, and potentially all visualisations, are still publishable output artefacts that would be presented by LPAs on their own websites. 
 
-The improvement here is that certain CMSs could be automatically hooked in so that they could publish at the click of a button. In this scenario, the LPAs are still responsible for the state of the published data and thus it doesn’t preclude the use of external PropTech solutions if the data standards are followed (NB. This is the case for all options above).
+The improvement here is that certain CMSs could be automatically hooked in so that they could publish at the click of a button. In this scenario, the LPAs are still responsible for the state of the published data and thus it doesn’t preclude the use of external PropTech solutions if the data standards are followed (NB. This is the case for all scenarios above).
 
 ![image](https://github.com/digital-land/plan-making/assets/93914515/7b24a7fb-a672-45e1-a388-05e2da5442c6)
 
@@ -362,12 +367,10 @@ Figure 9 - Hybrid 2
 * Further increased development and maintenance cost required by DLUHC, esp. to support publishing functionality.
 * Removes cost on LPAs compared to Federated 4, Federated 5 and Hybrid 1 for design, process and maintenance.
  
-## Option: Centralised
-As mentioned in previous documents this could be called “Digital Local Plans as a Platform”. 
+## Scenario: Centralised
+As mentioned in previous documents this could be called “Digital Local Plans as a Platform”. A fully centralised solution would likely be an all-encompassing scalable cloud-based website using the GDS Design System, a robust backend and an appropriate data storage solution for the creation, reviewing, publishing, searching, and viewing of local plans. This would have to be fully funded, researched, specified and designed from the ground up. 
 
-A fully centralised solution would likely be an all-encompassing scalable cloud-based website using the GDS Design System, a robust backend and an appropriate data storage solution for the creation, reviewing, publishing, searching, and viewing of local plans. This would have to be fully funded, researched, specified and designed from the ground up. 
-
-It could work similarly to, or even be integrated with, the existing PlanX capabilities and infrastructure or entirely independently as a central GOV.UK service like the [Tax Service.](https://www.tax.service.gov.uk/) These could be identified as a Centralised 1 and 2 pair of options. Generally, these options are architecturally the same, but perhaps there is a slight variation in functionality and management – local branding for example.
+It could work similarly to, or even be integrated with, the existing PlanX capabilities and infrastructure or entirely independently as a central GOV.UK service like the [Tax Service.](https://www.tax.service.gov.uk/) These could be identified as a Centralised 1 and 2 pair of scenarios. Generally, these scenarios are architecturally the same, but with a slight variation in their operation model.
 
 ![image](https://github.com/digital-land/plan-making/assets/93914515/38c3e691-ec3f-4b47-908f-66b9bbabe327)
 
@@ -399,20 +402,22 @@ Figure 10 - Centralised
 * Everyone would have to be trained to use the new platform.
 
 # Summary 
-The intent of the above options is to give a generalised view on technical, policy, user and cost implications. In practice, each service or sub-service may be wanting to use a particular option depending on the circumstances and the research in each area.
+The intent of the above scenarios is to give a generalised view on technical, policy, user and cost implications. In practice, each service or sub-service may be wanting to use a particular scenario depending on the circumstances and the research in each area.
 
-There are a few levels to the way these options can be put together, and this first diagram indicates how more tools and services (i.e. functionality) can be added or how some functions and/or resources can be hosted differently to achieve different levels of interoperability and information sharing.
+There are a few levels to the way these scenarios can be put together, and this first diagram indicates how more tools and services (i.e. functionality) can be added or how some functions and/or resources can be hosted differently to achieve different levels of interoperability and information sharing. The second gives another, more in depth overview perspective of the scenarios and their overlaps and may be found on the [Tech Pod Mural](https://app.mural.co/t/sl9812/m/sl9812/1675775629307/bd1cd07537b8641c99545922e27df973d16a46c2?wid=0-1695717341016) in higher resolution.
 
 ![image](https://github.com/digital-land/plan-making/assets/93914515/2b69d6e1-f88d-48f4-aa03-b4530308c822) 
 
 Figure 11 - Flow of options from small changes to large changes
 
-This could, therefore, be used as a stepping-stone approach where the overall service adds more and more capabilities and moves more central as feedback is received and actioned. It’s worth noting that it may not be necessary to choose one option over another as given this link between them, nothing needs to be set in stone at this stage and we can move between the options.
+
+
+These scenarios could, therefore, be used as a stepping-stone approach where the overall service adds more and more capabilities and moves more central as feedback is received and actioned. It’s worth noting that it may not be necessary to choose one scenario over another as given this link between them, nothing needs to be set in stone at this stage and we can move between the scenarios.
 
 Vertical slices of the whole Local Plans service can be achieved through components that we can build small for quick wins while also building up to the most encompassing solutions.
 
 # Conclusions
-Each of the options above has its own merits. If we want to take out several categories discussed throughout the document in terms of best to worst, we might use the following.
+Independently, each of the scenarios above has its own merits. If we want to take out several categories discussed throughout the document in terms of best to worst, we might use the following evaluation criteria: 
 
 * DLUHC Cost: 
 More cost to DLUHC being Worst; less cost Best.
@@ -438,23 +443,29 @@ This gives us the following table.
 ![image](https://github.com/digital-land/plan-making/assets/93914515/a8984e25-7d1b-4807-845c-5d2a01ac5b20)
 
 
-This table is here just to provide a discussion point and doesn’t necessarily provide a direct answer to questions such as:
+This table is here to drive and enable discussion. Business decisions need to be made for the following questions:
 
-* Which option is most likely to achieve my goals?
+* Which scenario is most likely to achieve my goals?
 * What is the best course of action?
-* Which option is most beneficial?
+* Which scenario is most beneficial?
 
-However, it’s important to remember that given each option really does build upon the previous there is flexibility around the approach for each given service, sub-service or product. There are also several observations which can help us answer those sorts of questions above.
+However, it’s important to remember that given each option really does build upon the previous there is flexibility around the approach for each given service, sub-service or product. There may also be a downside in doing each service differently: additional overhead, but this is reduced given the stepping-stone approach. There are also several observations which can help us answer those sorts of questions above.
 
 **Observations:**
 
-* Low DLUHC cost options are good while DLUHC itself has low digital capability readily available. There are a lot of different services we can prototype using F2a, F2b and F3 as the basic approaches.
-* In simple terms, F4, F5, and H1 are best as they contain the least red and in the grander scheme provide the most flexibility, i.e. they don’t step on the toes of tools and processes that LPA are currently using or may want to use, but still provide tools and processes that raise the floor for low digital maturity LPAs.
-* While it might be appropriate to aim for F4 due to the cost sharing between DLUHC and LPAs, the jump up in lowering the technical complexity for LPA in H1 is substantial. It also means that changes locally remain just to individual websites and do not require any additional services which may hike the price of change requests for those in long-running contracts with third parties.
+* Low DLUHC cost scenarios are good while DLUHC itself has low digital capability readily available. There are a lot of different services we can prototype using F2a, F2b and F3 as the basic approaches where DLUHC can host for free.
+* In simple terms, F4, F5, and H1 are best as they contain the least red and in the grander scheme provide the most flexibility, i.e.
+  * they don’t step on the toes of tools and processes that LPA are currently using or may want to use,
+  * and, still provide tools and processes that raise the floor for low digital maturity LPAs.
+  * However, there is potential to exclude some LPAs either via cost due to change requests or simply through technical ability.
+* While it might be appropriate to aim for F4 due to the cost sharing between DLUHC and LPAs, the jump up in lowering the technical complexity for LPA in H1 is substantial.
+  * It also means that changes locally remain just to individual websites and do not require any additional services which may hike the price of change requests for those in long-running contracts with third parties.
 * User research has shown a less favourable opinion on the self-hosted platforms as suggested in F5 due to the overhead of maintenance at LPAs over and above their normal services.
-* Individual LPA IT Policy may come into play in all the options excluding Centralised.
-* Opting for a fully centralised approach would rule out many of the other options and would incur significant DLUHC costs and require hiring and setting up a team. At this stage of the work, we would not recommend this option because the benefits that this approach could bring do not yet justify the costs and narrowing down the other options.
-* More co-design work is needed with LPAs in the next phase of activity to build out the benefits of some of these approaches.
+  * All the other scenarios require much less maintenance by the LPA. Centralised and H2 because they are hosted by DLUHC. F1 to F4 because it’s done with a distributed model.
+* Individual LPA IT Policy may come into play in all the scenarios excluding Centralised.
+* Opting for a fully centralised approach would rule out many of the other scenarios and would incur significant DLUHC costs and require hiring and setting up a team. At this stage of the work, we would not recommend this because the benefits that this approach could bring do not yet justify the costs and narrowing down the other scenarios.
+* More co-design work is needed with LPAs in the next phase of activity to build out the benefits of some of these approaches and understand the adoption implications.
+
 
 
 
