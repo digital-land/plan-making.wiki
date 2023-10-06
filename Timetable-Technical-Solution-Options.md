@@ -120,11 +120,9 @@ As part of the Apha an end-to-end proof of concept for timetables was built. Thi
 
 ## Creation of Timetable Data
 
-To investigate how timetable data files could be generated, a PoC timetable form was created to capture and output timetable data. The form matched the UCD prototype designs and followed the recommended GDS pattern by asking questions across multiple pages.
+To investigate how timetable data files could be created, a PoC timetable form was created to capture and output timetable data. The form matched the UCD prototype designs and followed the recommended GDS pattern by asking questions across multiple pages.
 
 The form showcased how a DLUHC hosted form could allow LPAs to:
-
-
 
 * Create a brand new timetable from scratch, where the fields in the form are empty and the LPA must provide all of the information.
 * Edit an existing timetable, by re-uploading an existing data file. This would pre-populate all of the fields in the form with the previous responses, allowing the LPA to make small edits to parts of the information.
