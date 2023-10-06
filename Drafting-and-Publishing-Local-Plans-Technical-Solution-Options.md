@@ -119,6 +119,63 @@ A CMS would greatly reduce the technical onus on LPAs, by allowing them to easil
 
 # Alpha Investigation and Proof of Concept
 
+As part of the Apha we build an end-to-end proof of concept for a policy builder. This used an example data standard we created ourselves, then built upon that with tools for: data creation, storage and visualisation.
+
+## Creation of Policy Data
+
+To investigate how policy data files could be created, a PoC policy form was created to capture and out policy data. The form matched the UCD prototype designs and asked all questions on a single page. It showcased how a DLUHC hosted for could allow LPAs to create a brand new policy from scratch. It would also be possible to extend the functionality of the form, allowing previously created policy data to be uploaded into the form and edited.
+
+The pages on the form could be validated to ensure that LPAs provide information that meets data standards. For example, validating that dates are not in the past. If errors did occur, a message indicating that the data is invalid could be presented to the user, giving them instant visual feedback to help correct the data.
+
+Once all of the questions in the form were answered, the user would be taken to a final page with a download button. Clicking this button would save a copy of the file to the user's computer.
+
+## Storage of Policy Data
+
+A federated data storage solution was used for the PoC. This options was explored because:
+
+* Federated data storage is a less common and more difficult solution, therefore we wanted to test the validity of this approach.
+* It was indicated that LPAs would likely want to retain control of their data, making a federated approach the more likely solution going into beta.
+
+Federated storage proved to be an effective solution for the policy data file. The form would provide a download of the file, which would get saved onto the user’s computer. This file could then be used to publish a visualisation of the policy to a website.
+
+While a federated solution was explored, this does not preclude using centralised storage. As part of other PoC work, centralised storage was also proven effective for managing form data. This approach kept data in a local cache and periodically synced the data with an s3 bucket-like storage. It was designed to be vendor agnostic, proving any cloud provided storage provider could be used.
+
+The format of the data file was also an important consideration of the PoC work. The draft specification for a development policy currently requires Comma-Separated Values (CSV) as the policy file format. However, this format had several downsides when used in this PoC:
+
+* Validation and processing the data was more difficult and mistakes were more likely to be introduced.
+* Two files were needed to represent a full policy: one for the policy one for the policy area. This would make it more difficult for LPAs to manage the data in a federated storage solution.
+
+Therefore, the format used in the PoC was JavaScript Object Notation (JSON) instead. This data format was both easier to validate than CSV data and it only needed one file to store all of the data. Despite the limitations discussed, CSV is still a valid format. Plus, it is not a binary choice between CSV and JSON, both formats could be supported if desired.
+
+## Visualisation of Policy Data
+
+The policy visualisation supported being added to an LPAs existing website via a CDN. The visualisation was built using a JavaScript library (React), so could be added to any existing HTML web page or CMS with small code snippets. The steps needed would be as follows:
+
+Inject the DLUHC code into an existing webpage or CMS via the CDN:
+```
+<head>
+  <script type="module" src="https://cdn.jsdelivr.net/dluhc.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/dluhc.css" />
+</head>
+```
+
+Render the policy component with the data file:
+```
+<body>
+  <div id="policy" role="main"></div>
+  <script type="module">
+    window.DLUHC.renderPolicy(
+      {
+        schemaFilepath: "/public/policy.json",
+      },
+      document.getElementById("policy")
+    );
+  </script>
+</body>
+```
+
+All of this code is static, so can be copied from online instructions and examples. The only parts that would need to change would be the configuration options, such as the location of their policy data file.
+
 # Technical Recommendations
 Every option discussed is technically feasible, but has different benefits and downsides. Therefore, a recommendation depends on what criteria are most important. The options presented are not final, they can be built upon as incremental steps to reach a specific goal. Based on the findings from the alpha investigation, some recommendations can be made as next steps for Drafting and Publishing Local Plans.
 
