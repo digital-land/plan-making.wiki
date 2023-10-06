@@ -1,5 +1,5 @@
 # SOW12
-- [Hosting Options](https://github.com/digital-land/plan-making/wiki/Hosting-Options-Overview)
+- [Hosting Scenarios](https://github.com/digital-land/plan-making/wiki/Hosting-Options-Overview)
 
 
 # SOW13 - Selecting and Publicising Sites
