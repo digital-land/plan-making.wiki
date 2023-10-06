@@ -83,7 +83,7 @@ In summary this would, in terms of hosting, be:
 
 The guidance (online instructions and examples) and data standards form the backbone of all the scenarios.
 
-![image](https://github.com/digital-land/plan-making/assets/93914515/a86a1d62-16ac-4478-9866-e64406c279d8)
+<img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/a86a1d62-16ac-4478-9866-e64406c279d8">
 Figure 2 - Federated 1
 
 **Technical Implications**
