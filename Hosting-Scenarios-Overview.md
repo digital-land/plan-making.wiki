@@ -417,13 +417,9 @@ The intent of the above scenarios is to give a generalised view on technical, po
 ## An incremental approach
 We have provided an overview of all hosting scenarios here for consideration when looking at individual services or sub-services as part of the ongoing Local Plan based discoveries, alphas and betas. This can actually be seen as a flexible incremental approach to hosting within the overall operating model.
 
-![image](https://github.com/digital-land/plan-making/assets/93914515/2b69d6e1-f88d-48f4-aa03-b4530308c822) 
+![image](https://github.com/digital-land/plan-making/assets/114409037/2b9e0b95-1f64-4597-9541-2be80700571a)
 
-Figure 11 - Flow of options from small changes to large changes
-
-These options could be used as a stepping-stone approach where the overall service adds more and more capabilities and there is great flexibility in terms of delivery and development as we learn more and gain greater understanding and certainty. We can stay light and low cost with an aim to do more as time goes on. More co-design work is needed with LPAs in the next phase of activity to build out the benefits of these approaches and understand the adoption.
-
-Vertical slices of the whole Local Plans service could be achieved through small components that we can build for quick wins, while also building up to the most encompassing solutions. Business decisions will need to be made by DLUHC about the preferred hosting for each individual service or sub-service. And individual LPAs would also be able to decide on which services or sub-services they use.
+Figure 11 - Overview.
 
 # Conclusions
 Independently, each of the scenarios above has its own merits. If we want to take out several categories discussed throughout the document in terms of best to worst, we might use the following evaluation criteria: 
@@ -442,7 +438,7 @@ Independently, each of the scenarios above has its own merits. If we want to tak
 
 This gives us the following table.
 
-![image](https://github.com/digital-land/plan-making/assets/93914515/a8984e25-7d1b-4807-845c-5d2a01ac5b20)
+![image](https://github.com/digital-land/plan-making/assets/114409037/ec4fedbc-ee1a-48b7-9d8b-c475540da7e6)
 
 This table is here to drive and enable discussion. Business decisions need to be made for the following questions:
 
@@ -454,7 +450,6 @@ However, it’s important to remember that given each option really does build u
 
 **Observations:**
 
-* Hosting scenarios that are less complex for LPAs to use require more complexity (and cost) for DLUHC to build (and maintain). Different services will have different user needs and existing workflows that complicate what LPAs need and can do. We can also group these into 5 at a higher architectural level.
 * Low DLUHC cost scenarios are good while DLUHC itself has low digital capability readily available. There are a lot of different services we can prototype using F2a, F2b and F3 as the basic approaches where DLUHC can host for free.
 * In simple terms, F4, F5, and H1 are best as they contain the least red and in the grander scheme provide the most flexibility, i.e.
   * they don’t step on the toes of tools and processes that LPA are currently using or may want to use,
@@ -471,7 +466,19 @@ However, it’s important to remember that given each option really does build u
   * At this stage of the work, we would not recommend this because the benefits that this approach could bring do not yet justify the costs and narrowing down the other scenarios.
 * More co-design work is needed with LPAs in the next phase of activity to build out the benefits of some of these approaches and understand the adoption implications.
 
-
 **Business decisions will need to be made about the preferred hosting for each individual service or sub-service.**
 
+# Final Words
+Hosting scenarios that are less complex for LPAs to use require more complexity (and cost) for DLUHC to build (and maintain). Different services will have different user needs and existing workflows that complicate what LPAs need and can do. We can also group these into 5 at a higher architectural level.
 
+![image](https://github.com/digital-land/plan-making/assets/114409037/5a5a270e-ff96-4e1a-86e1-92a94332b401)
+
+Figure 12 - Trade-offs for government and LPAs
+
+These options could be used as a stepping-stone approach where the overall service adds more and more capabilities and there is great flexibility in terms of delivery and development as we learn more and gain greater understanding and certainty. We can stay light and low cost with an aim to do more as time goes on. More co-design work is needed with LPAs in the next phase of activity to build out the benefits of these approaches and understand the adoption.
+
+![image](https://github.com/digital-land/plan-making/assets/114409037/6c7c208f-125a-40fa-90b6-e4d63d05ffe6)
+
+Figure 13 - An incremental approach
+
+Vertical slices of the whole Local Plans service could be achieved through small components that we can build for quick wins, while also building up to the most encompassing solutions. Business decisions will need to be made by DLUHC about the preferred hosting for each individual service or sub-service. And individual LPAs would also be able to decide on which services or sub-services they use.
