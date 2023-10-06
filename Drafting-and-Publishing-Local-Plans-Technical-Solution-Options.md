@@ -4,8 +4,10 @@ The focus of this page is to provide an overview of the technical solution optio
 # Background
 
 Under the current Local Plan system, LPAs are required to publish a document that outlines:
-Site Allocations - where the council would like development to occur.
-Planning Policy - rules that people should follow if they want to build in that area.
+
+* Site Allocations - where the council would like development to occur.
+* Planning Policy - rules that people should follow if they want to build in that area.
+
 Local Plans are not standardised, with LPAs drafting and publishing them in different ways, with many LPAs relying on a paper-based, manual process. This causes plan making to be a long and costly process, with low engagement and confidence in planning. This then leads to the local plan not being used and development goes in a different direction.
 
 The main goals of introducing a new process for creating a local plan are:
