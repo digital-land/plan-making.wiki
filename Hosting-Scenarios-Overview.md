@@ -75,10 +75,9 @@ Each scenario is accompanied by a diagram and uses the following key to demonstr
 Figure 1 - Scenarios Diagram Key
  
 ## Scenario: Federated 1
-<div align="right">
-   <img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/a86a1d62-16ac-4478-9866-e64406c279d8">
+<img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/a86a1d62-16ac-4478-9866-e64406c279d8"/>
 Figure 2 - Federated 1
-</div>
+
 Simply put this is the “Guidance with data standards” scenario. Technically this is building on what currently exists in terms of hosting and is very much like continuing the as-is scenario: DLUHC provided guidance and data standards with planning data collection. 
 
 In summary this would, in terms of hosting, be:
@@ -87,8 +86,6 @@ In summary this would, in terms of hosting, be:
 * Online guidance with examples for technical staff creating and hosting the data files to go on [planning.data.gov.uk](https://github.com/digital-land/plan-making/wiki/planning.data.gov.uk). Formalising their specification for the standards needed in targeted areas, see [Specifications](https://digital-land.github.io/specification/specification/).
 
 The guidance (online instructions and examples) and data standards form the backbone of all the scenarios.
-
-
 
 **Technical Implications**
 
@@ -118,7 +115,7 @@ In this scenario we see the addition of small independent tools provided by DLUH
 
 In terms of hosting this would likely include downloadable programmatic tools hosted in public repositories on the Digital Land GitHub instance. NB. This is in addition to the guidance hosted in Federated 1 above. This might include tools just simply to help with or establish data standards.
 
-![image](https://github.com/digital-land/plan-making/assets/93914515/56bba27d-c54a-47b6-aa41-6edc76374a96)
+<img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/56bba27d-c54a-47b6-aa41-6edc76374a96"/>
 Figure 3 - Federated 2a
 
 **Technical Implications**
@@ -149,7 +146,7 @@ This scenario bears a resemblance to Federated 2a (hence the a and b nature of t
 
 In terms of hosting this would likely include small services hosted in public repositories on the Digital Land GitHub instance and served through GitHub Pages. Another option here is to have a separate deployment to a separate website provider, however, this would require more management and potentially some small extra cost. NB. This is in addition to the guidance hosted in Federated 1 above.
 
-![image](https://github.com/digital-land/plan-making/assets/93914515/491a5a0b-d592-4b6e-b138-fe52ec97d3b9)
+<img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/491a5a0b-d592-4b6e-b138-fe52ec97d3b9"/>
 Figure 4 – Federated 2b
 
 **Technical Implications**
@@ -184,7 +181,7 @@ A content delivery network (CDN) solution is required for this to work. However,
 
 More detailed documentation with instructions is required over and above that proposed in backbone guidance and data standards – however, it could be hosted alongside either and thus incurs no additional hosting cost.
 
-![image](https://github.com/digital-land/plan-making/assets/93914515/a6b34466-d709-4d54-b162-2c57e6e15815)
+<img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/a6b34466-d709-4d54-b162-2c57e6e15815"/>
 Figure 5 - Federated 3
 
 **Technical Implications**
@@ -223,7 +220,7 @@ This does come down to individual service requirements, e.g. only storage is req
 
 As with Federated 3 above, more detailed documentation with instructions is required over and above that proposed in backbone guidance and data standards – however, it could be hosted alongside either and thus incurs no additional hosting cost.
 
-![image](https://github.com/digital-land/plan-making/assets/93914515/94346380-7468-4b68-8a66-f504aed8cb65)
+<img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/94346380-7468-4b68-8a66-f504aed8cb65"/>
 Figure 6 - Federated 4
 
 **Technical Implications**
@@ -263,7 +260,7 @@ The process tools would need to include a registration process for authorisation
 
 This data storage could be provided as part of the PDP or entirely separate.
 
-![image](https://github.com/digital-land/plan-making/assets/93914515/00b0233d-acb0-434d-86fd-7f9a9a205422)
+<img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/00b0233d-acb0-434d-86fd-7f9a9a205422"/>
 Figure 7 - Hybrid 1
 
 **Technical Implications**
@@ -303,7 +300,7 @@ However, the platform itself is developed and moderated (esp. in terms of it bei
 
 This is like the way LocalGov Drupal operates, and it would even be an option to develop the services as part of the LocalGov Drupal library of tools. There are two options even for this, develop wholly Drupal only Custom Modules, or build wrappers for the tools created in the previous Federated scenarios. Building wrappers means that the tools hosted in CDNs mentioned above would still be available to other CMSs and in-house development but the recommendation for low capability LPAs would be to use Drupal. However, these tools would also work without the wrappers so developing a wrapper might not be necessary if there are good instructions
 
-![image](https://github.com/digital-land/plan-making/assets/93914515/3beefc08-867f-42a5-ba19-c4263aadb060)
+<img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/3beefc08-867f-42a5-ba19-c4263aadb060"/>
 Figure 8 - Federated 5
 
 **Technical Implications**
@@ -340,7 +337,7 @@ This scenario is a halfway house between Federated 5 and Centralised. This is be
 
 The improvement here is that certain CMSs could be automatically hooked in so that they could publish at the click of a button. In this scenario, the LPAs are still responsible for the state of the published data and thus it doesn’t preclude the use of external PropTech solutions if the data standards are followed (NB. This is the case for all scenarios above).
 
-![image](https://github.com/digital-land/plan-making/assets/93914515/7b24a7fb-a672-45e1-a388-05e2da5442c6)
+<img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/7b24a7fb-a672-45e1-a388-05e2da5442c6"/>
 Figure 9 - Hybrid 2
 
 **Technical Implications**
@@ -374,7 +371,7 @@ As mentioned in previous documents this could be called “Digital Local Plans a
 
 It could work similarly to, or even be integrated with, the existing PlanX capabilities and infrastructure or entirely independently as a central GOV.UK service like the [Tax Service.](https://www.tax.service.gov.uk/) These could be identified as a Centralised 1 and 2 pair of scenarios. Generally, these scenarios are architecturally the same, but with a slight variation in their operation model.
 
-![image](https://github.com/digital-land/plan-making/assets/93914515/38c3e691-ec3f-4b47-908f-66b9bbabe327)
+<img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/38c3e691-ec3f-4b47-908f-66b9bbabe327"/>
 Figure 10 - Centralised
 
 **Technical Implications**
