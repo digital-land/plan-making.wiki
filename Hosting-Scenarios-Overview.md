@@ -44,19 +44,29 @@ Once a planning authority is registered, they get “a single point of access fo
 In brief, it is a self-hosted CMS (Content Management System) and an [open-source](https://en.wikipedia.org/wiki/Open_source) project. It has its own [documentation](https://docs.localgovdrupal.org/) for developers and content designers.
  
 # Hosting Scenarios
-Updated Local Plan policies, requirements and online support will be introduced in the coming years, with aim to help make the process of creating and using Local Plans simpler, faster and more accessible, for all parties involved. 
+## Introduction
+### What hosting decisions need to be made? 
+Across the Local Plan-making process, DLUHC will publish a number of new standards (instructions), products (tools), and services that need to be accessed and used by local authorities with aim to help make the process of creating and using Local Plans simpler, faster and more accessible, for all parties involved. Local authorities will use these to generate and then publish new content and data. 
  
 To support the whole user base with these changes, we have been investigating opportunities to utilise the most effective technical and digital solutions to ensure guidance, templates, tools, supporting data and general support effectively improve the end-to-end NLP Journey.
 
+For each of these components, hosting decisions need to be made: 
+* Where will the instructions, products, and services that DLUHC provide be hosted?
+* How will they be accessed by LPAs? 
+* Where will the data and content that LPAs generate be stored? 
+* Where will the data and content that LPAs publish be hosted?
+* Does it fit with the planned operating model and/or can it help inform the model? 
+
+### What are the different ways DLUHC can host products and services?
 Here we aim to discuss architectural patterns in the form of hosting scenarios that can be used to provide some perspective on the art of the possible. These possibilities can then be useful for consideration when looking at individual services or sub-services as part of the ongoing Local Plan based discoveries, alphas and betas.
 
-There are several hosting scenarios, and they all fall under the banner of either federated, centralised or hybrid.
+There are several hosting scenarios, and they broadly fall into three categories: 
 
-**Federated**: Using a federated architecture pattern that allows data and its processing to be organised and held by each individual LPA but uses standards for interoperability and information sharing designed by DLUHC.
+* **Federated**: Using a federated architecture pattern that allows data and its processing to be organised and held by each individual LPA but uses standards for interoperability and information sharing designed by DLUHC.
 
-**Centralised**: Using a centralised architecture pattern that sees all the functions, resources and data controlled by DLUHC (or a third party) on behalf of all the LPAs.
+** *Centralised**: Using a centralised architecture pattern that sees all the functions, resources and data controlled by DLUHC (or a third party) on behalf of all the LPAs.
 
-**Hybrid**: Using a mixture of mostly federated architecture, but where some of the resources and data is controlled centrally by DLUHC (or a third party) on behalf of all the LPAs.
+* **Hybrid**: Using a mixture of mostly federated architecture, but where some of the resources and data is controlled centrally by DLUHC (or a third party) on behalf of all the LPAs.
 
 Each scenario is accompanied by a diagram and uses the following key to demonstrate “as-is”, “added in a previous option” and “new to this option” items. Thus, indicating how moving through scenarios replaces more and more of the as-is parts.
 
@@ -404,44 +414,35 @@ Figure 10 - Centralised
 # Summary 
 The intent of the above scenarios is to give a generalised view on technical, policy, user and cost implications. In practice, each service or sub-service may be wanting to use a particular scenario depending on the circumstances and the research in each area.
 
-There are a few levels to the way these scenarios can be put together, and this first diagram indicates how more tools and services (i.e. functionality) can be added or how some functions and/or resources can be hosted differently to achieve different levels of interoperability and information sharing. The second gives another, more in depth overview perspective of the scenarios and their overlaps and may be found on the [Tech Pod Mural](https://app.mural.co/t/sl9812/m/sl9812/1675775629307/bd1cd07537b8641c99545922e27df973d16a46c2?wid=0-1695717341016) in higher resolution.
+## An incremental approach
+We have provided an overview of all hosting scenarios here for consideration when looking at individual services or sub-services as part of the ongoing Local Plan based discoveries, alphas and betas. This can actually be seen as a flexible incremental approach to hosting within the overall operating model.
 
 ![image](https://github.com/digital-land/plan-making/assets/93914515/2b69d6e1-f88d-48f4-aa03-b4530308c822) 
 
 Figure 11 - Flow of options from small changes to large changes
 
+These options could be used as a stepping-stone approach where the overall service adds more and more capabilities and there is great flexibility in terms of delivery and development as we learn more and gain greater understanding and certainty. We can stay light and low cost with an aim to do more as time goes on. More co-design work is needed with LPAs in the next phase of activity to build out the benefits of these approaches and understand the adoption.
 
-
-These scenarios could, therefore, be used as a stepping-stone approach where the overall service adds more and more capabilities and moves more central as feedback is received and actioned. It’s worth noting that it may not be necessary to choose one scenario over another as given this link between them, nothing needs to be set in stone at this stage and we can move between the scenarios.
-
-Vertical slices of the whole Local Plans service can be achieved through components that we can build small for quick wins while also building up to the most encompassing solutions.
+Vertical slices of the whole Local Plans service could be achieved through small components that we can build for quick wins, while also building up to the most encompassing solutions. Business decisions will need to be made by DLUHC about the preferred hosting for each individual service or sub-service. And individual LPAs would also be able to decide on which services or sub-services they use.
 
 # Conclusions
 Independently, each of the scenarios above has its own merits. If we want to take out several categories discussed throughout the document in terms of best to worst, we might use the following evaluation criteria: 
 
-* DLUHC Cost: 
-More cost to DLUHC being Worst; less cost Best.
-* DLUHC Technical Complexity: 
-More complexity to DLUHC being Worst; less being Best.
-* LPA Cost:
-More cost to LPA being Worst; less cost Best.
-* LPA Technical Complexity:
-More complexity to LPA being Worst; less being Best.
-* LPA Inclusivity:
-Including more LPAs being Best, including less being Worst.
-* LPA Freedom:
-Allowing more freedom for design of presentation and process is Best; less freedom Worst.
-* Presentation Consistency:
-Presenting data in a more consistent way to the end user is Best; less consistency is Worst.
-* Process Consistency:
-Processing data, timelines and step-by-steps in a more consistent way to the end user is Best; less consistency is Worst.
-* PropTech Inclusivity:
-Including more PropTech innovation being Best, including less being Worst.
+* **DLUHC Cost**: _More cost in terms of hosting, development and maintenance to DLUHC_ being **Worst**; less cost **Best**.
+* **DLUHC Technical Complexity**: _More technical development and maintenance required by DLUHC_ being **Worst**; less being **Best**.
+* **LPA Cost**: _More cost in terms of hosting, development and maintenance to LPA_ being **Worst**; less cost **Best**.
+* **LPA Technical Complexity**: _More technical development and maintenance required by LPAs_ being **Worst**; less being **Best**.
+* **LPA Inclusivity**: _Scenario includes more LPAs through ease of use and integration_ being **Best**, including less being **Worst**.
+* **LPA Freedom**: _Allowing more freedom for design of presentation and process_ (i.e. LPAs can continue doing thing the way they currently do) is **Best**; less freedom **Worst**.
+* **Presentation Consistency**: _Presenting data in a more consistent way to the end user_ is **Best**; less consistency is **Worst**.
+* **Process Consistency**: _Processing data, timelines and step-by-steps in a more consistent way_ is **Best**; less consistency is **Worst**.
+* **PropTech Inclusivity**: _Including more PropTech innovation and integration_ being **Best**, including less being **Worst**.
+
+**NOTE:** _Technical Feasibility and Operability are just two considerations - user desirability, usability, and viability for the organisation are other key criteria. DLUHC needs to make a decision for each individual instruction, tool, or service._
 
 This gives us the following table.
 
 ![image](https://github.com/digital-land/plan-making/assets/93914515/a8984e25-7d1b-4807-845c-5d2a01ac5b20)
-
 
 This table is here to drive and enable discussion. Business decisions need to be made for the following questions:
 
@@ -453,18 +454,23 @@ However, it’s important to remember that given each option really does build u
 
 **Observations:**
 
+* Hosting scenarios that are less complex for LPAs to use require more complexity (and cost) for DLUHC to build (and maintain). Different services will have different user needs and existing workflows that complicate what LPAs need and can do. We can also group these into 5 at a higher architectural level.
 * Low DLUHC cost scenarios are good while DLUHC itself has low digital capability readily available. There are a lot of different services we can prototype using F2a, F2b and F3 as the basic approaches where DLUHC can host for free.
 * In simple terms, F4, F5, and H1 are best as they contain the least red and in the grander scheme provide the most flexibility, i.e.
   * they don’t step on the toes of tools and processes that LPA are currently using or may want to use,
   * and, still provide tools and processes that raise the floor for low digital maturity LPAs.
-  * However, there is potential to exclude some LPAs either via cost due to change requests or simply through technical ability.
+  However, there is potential to exclude some LPAs either via cost due to change requests or simply through technical ability.
 * While it might be appropriate to aim for F4 due to the cost sharing between DLUHC and LPAs, the jump up in lowering the technical complexity for LPA in H1 is substantial.
   * It also means that changes locally remain just to individual websites and do not require any additional services which may hike the price of change requests for those in long-running contracts with third parties.
 * User research has shown a less favourable opinion on the self-hosted platforms as suggested in F5 due to the overhead of maintenance at LPAs over and above their normal services.
   * All the other scenarios require much less maintenance by the LPA. Centralised and H2 because they are hosted by DLUHC. F1 to F4 because it’s done with a distributed model.
-* Individual LPA IT Policy may come into play in all the scenarios excluding Centralised.
-* Opting for a fully centralised approach would rule out many of the other scenarios and would incur significant DLUHC costs and require hiring and setting up a team. At this stage of the work, we would not recommend this because the benefits that this approach could bring do not yet justify the costs and narrowing down the other scenarios.
+* Individual LPA IT Policy/Strategy may come into play in all the non-Centralised scenarios, thus co-design is important.
+* Centralised could work similarly to, or even be integrated with, the existing PlanX capabilities and infrastructure or entirely independently as a central GOV.UK service like the Tax Service. 
+  * These could be identified as a Centralised 1 and 2 pair of scenarios. Generally, these options are architecturally the same, but with a slight variation in the overall operating model.
+  * Opting for a fully centralised approach upfront could rule out many of the other options and could incur significant DLUHC costs and require hiring and setting up a team. However, this is dependant on the operating model. 
+  * At this stage of the work, we would not recommend this because the benefits that this approach could bring do not yet justify the costs and narrowing down the other scenarios.
 * More co-design work is needed with LPAs in the next phase of activity to build out the benefits of some of these approaches and understand the adoption implications.
+
 
 **Business decisions will need to be made about the preferred hosting for each individual service or sub-service.**
 
