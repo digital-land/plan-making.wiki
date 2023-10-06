@@ -33,7 +33,7 @@ There are a range of options for how LPAs could create policies in this new data
 
 ### Online Instructions and Data Standards
 
-This solution aligns with the Federated 1 hosting option. It would be very similar to what currently exists, but with new online instructions, examples and data standards published under the LURB. These new data standards would make policy data more standardised across the different LPAs.
+This solution aligns with the [Federated 1](https://github.com/digital-land/plan-making/wiki/Hosting-Scenarios-Overview#scenario-federated-1) hosting option. It would be very similar to what currently exists, but with new online instructions, examples and data standards published under the LURB. These new data standards would make policy data more standardised across the different LPAs.
 
 DLUHC could publish these instructions and data standards to their existing websites at no extra cost. LPAs would go to the DLUHC website and read the instructions and examples, after which they would use that information to create their own policy data file. Unless the LPA had custom software, the process of creating the data file would be entirely manual. This manual process would put greater technical onus on lower skilled/resourced LPAs (especially when creating GIS data), as they may be unfamiliar with the data format or the standards.
 
@@ -43,7 +43,7 @@ To achieve consistency and allow for national tracking, online instructions and 
 
 ### Downloadable Tools
 
-This solution aligns with the Federated 2a hosting option. It would build upon the online instructions and data standards, by also providing a code-based tool to help LPAs validate their policy data. This tool could be made freely available to all LPAs, by hosting it in a public repository on the Digital Land GitHub instance.
+This solution aligns with the [Federated 2a](https://github.com/digital-land/plan-making/wiki/Hosting-Scenarios-Overview#scenario-federated-2a) hosting option. It would build upon the online instructions and data standards, by also providing a code-based tool to help LPAs validate their policy data. This tool could be made freely available to all LPAs, by hosting it in a public repository on the Digital Land GitHub instance.
 
 LPAs would go to the DLUHC hosted website and read the instructions and examples, after which they would use that information to create their own policy data file. They could then download the tool (the download could be linked to from the online instructions) and run it to validate their data. The checks performed by the tool would ensure that the file meets the data standards e.g. dates are in the right format. If there are errors with the data, a message could be displayed, explaining to the user what needed to be changed. After the data has been corrected, the tool could be run again to verify there are no more errors.
 
@@ -51,7 +51,7 @@ Using a tool to validate the data that LPAs create would reduce the likelihood o
 
 ### DLUHC Hosted Website
 
-This solution aligns with the Federated 2b onwards hosting options. It would build upon the online instructions and data standards, by also providing a DLUHC hosted website to help LPAs create and validate their policy data. The website could be hosted on existing DLUHC infrastructure, or via free hosting options such as GitHub pages.
+This solution aligns with the [Federated 2b](https://github.com/digital-land/plan-making/wiki/Hosting-Scenarios-Overview#scenario-federated-2b) onwards hosting options. It would build upon the online instructions and data standards, by also providing a DLUHC hosted website to help LPAs create and validate their policy data. The website could be hosted on existing DLUHC infrastructure, or via free hosting options such as GitHub pages.
 
 LPAs would go to the DLUHC hosted website and read the instructions and examples, after which they would follow a link to a form where they can input the relevant policy information. Once the form is complete, the policy data file would be created by the website, with all of the information in the correct format. The data could also be reuploaded into the form, prepopulating all of the fields, allowing small edits to be made to update the policy.
 
@@ -59,7 +59,7 @@ By having a form hosted on a website, the technical onus on LPAs would be greatl
 
 ### Content Management System
 
-This solution aligns with the Federated 5 & Hybrid 2 hosting options. It would build upon the online instructions and data standards, by also providing a form within a content management system (CMS), to help LPAs create and validate their policy data. This would be implemented as a library for an existing CMS e.g. [LocalGov Drupal](https://localgovdrupal.org/).
+This solution aligns with the [Federated 5](https://github.com/digital-land/plan-making/wiki/Hosting-Scenarios-Overview#scenario-federated-5) & [Hybrid 2](https://github.com/digital-land/plan-making/wiki/Hosting-Scenarios-Overview#scenario-hybrid-2) hosting options. It would build upon the online instructions and data standards, by also providing a form within a content management system (CMS), to help LPAs create and validate their policy data. This would be implemented as a library for an existing CMS e.g. [LocalGov Drupal](https://localgovdrupal.org/).
 
 LPAs would go to the DLUHC hosted website and read the instructions and examples for how to create a policy. After which they would then go into their CMS and complete the policyform. The form would validate that the information provided is valid, or provide helpful error messages if not. Once the form has been completed, publishing that to the LPAs website could be as simple as clicking a button - depending on the CMS.
 
@@ -73,7 +73,7 @@ After an LPA has created a policy, the data file needs to be preserved. This wil
 
 ### Federated Data Storage
 
-This solution aligns with the Federated 1, 2a, 2b, 3 & 4 hosting options. Each LPA would be responsible for storing and maintaining their policy data files. If using a form to generate the policy, once completed, the form would download the data file onto the LPAs computer. Finally, to display that information on the LPAs website, they would have to give their web team a copy of the data file to then visualise.
+This solution aligns with the [Federated 1](https://github.com/digital-land/plan-making/wiki/Hosting-Scenarios-Overview#scenario-federated-1), [2a](https://github.com/digital-land/plan-making/wiki/Hosting-Scenarios-Overview#scenario-federated-2a), [2b](https://github.com/digital-land/plan-making/wiki/Hosting-Scenarios-Overview#scenario-federated-2b), [3](https://github.com/digital-land/plan-making/wiki/Hosting-Scenarios-Overview#scenario-federated-3) & [4](https://github.com/digital-land/plan-making/wiki/Hosting-Scenarios-Overview#scenario-federated-4) hosting options. Each LPA would be responsible for storing and maintaining their policy data files. If using a form to generate the policy, once completed, the form would download the data file onto the LPAs computer. Finally, to display that information on the LPAs website, they would have to give their web team a copy of the data file to then visualise.
 
 Having the data stored on each LPAs computer removes the risk/liability to DLUHC, as they would not be responsible for data loss. It would also remove the need to have dedicated people within DLUHC to manage and maintain the storage. Furthermore, there would be no need for a login/authentication system, as the data would only be accessible on the computers within the LPA.
 
@@ -81,7 +81,7 @@ However, this solution does have some limitations. By storing the data file on t
 
 ### Centralised Data Storage
 
-This solution aligns with the Hybrid 1 & Centralised hosting option. DLUHC would be responsible for storing and maintaining each LPAs policy data files. If using a form to generate the policy, once completed, the form would save the data file to DLUHC infrastructure. To display the information on their website, the LPAs web team would have to retrieve the file from DLUHCs infrastructure.
+This solution aligns with the [Hybrid 1](https://github.com/digital-land/plan-making/wiki/Hosting-Scenarios-Overview#scenario-hybrid-1) & [Centralised](https://github.com/digital-land/plan-making/wiki/Hosting-Scenarios-Overview#scenario-centralised) hosting option. DLUHC would be responsible for storing and maintaining each LPAs policy data files. If using a form to generate the policy, once completed, the form would save the data file to DLUHC infrastructure. To display the information on their website, the LPAs web team would have to retrieve the file from DLUHCs infrastructure.
 
 Not having the data stored on each LPAs computer removes the risk of data becoming out of sync. This is due to their only ever being one central copy of the data; any changes made would be applied to this same file and instantly visible to everyone. Also, there would be no risk of data being lost by the LPAs, as they would not have a copy of the data in the first place.
 
@@ -95,7 +95,7 @@ DLUHC has several options for LPAs to produce a visualisation of their policies.
 
 ### Online Instructions and Data Standards
 
-This solution aligns with the Federated 1 hosting option. It would be very similar to what currently exists, but with new online instructions, examples and data standards published under the LURB. DLUHC would not provide any tools to help LPA visualise their data, each individual LPA would be responsible for converting the data into a more visual format.
+This solution aligns with the [Federated 1](https://github.com/digital-land/plan-making/wiki/Hosting-Scenarios-Overview#scenario-federated-1) hosting option. It would be very similar to what currently exists, but with new online instructions, examples and data standards published under the LURB. DLUHC would not provide any tools to help LPA visualise their data, each individual LPA would be responsible for converting the data into a more visual format.
 
 Leaving the data visualisations up to each LPA would result in cosmetic differences in presentation. However, the underlying data would be in a consistent format across all LPAs (due to the data standards), thus improving the consistency of the type of information displayed.
 
@@ -103,7 +103,7 @@ Having to create a new visualisation may prove challenging for lower skilled/res
 
 ### CDN Policy Component
 
-This solution aligns with the Federated 3, 4 & Hybrid 1 hosting options. DLUHC would distribute a visualisation component that LPAs could use to display policy data on their websites. A content delivery network (CDN) could be used to freely distribute the component, LPAs would then add the policy to their website via small code snippets. Online instructions and examples could be published in addition to the component, showing how to incorporate it into existing LPA websites.
+This solution aligns with the [Federated 3](https://github.com/digital-land/plan-making/wiki/Hosting-Scenarios-Overview#scenario-federated-3), [4](https://github.com/digital-land/plan-making/wiki/Hosting-Scenarios-Overview#scenario-federated-4) & [Hybrid 1](https://github.com/digital-land/plan-making/wiki/Hosting-Scenarios-Overview#scenario-hybrid-1) hosting options. DLUHC would distribute a visualisation component that LPAs could use to display policy data on their websites. A content delivery network (CDN) could be used to freely distribute the component, LPAs would then add the policy to their website via small code snippets. Online instructions and examples could be published in addition to the component, showing how to incorporate it into existing LPA websites.
 
 Providing a component to visualise policy data would reduce the technical onus on lower skilled/resourced LPAs, as they would not be forced to create their own. But, using the component would not be mandatory either, more skilled/resourced LPAs would be free to innovate and create their own visualisations if desired. Furthermore, the component could be built to support customisation, allowing LPAs to modify its appearance to better match their own website.
 
@@ -111,7 +111,7 @@ Distributing the component via a CDN means it could be added to almost any exist
 
 ### Native Content Management System Module
 
-This solution aligns with the Federated 5 & Hybrid 2 hosting options. It is similar to the CDN Policy Component solution, but the visualisation would be distributed via a CMS module instead of a CDN. This would be implemented as a library for an existing CMS e.g. [LocalGov Drupal](https://localgovdrupal.org/) and works in tandem with the CMS Data Creation solution.
+This solution aligns with the [Federated 5](https://github.com/digital-land/plan-making/wiki/Hosting-Scenarios-Overview#scenario-federated-5) & [Hybrid 2](https://github.com/digital-land/plan-making/wiki/Hosting-Scenarios-Overview#scenario-hybrid-2) hosting options. It is similar to the CDN Policy Component solution, but the visualisation would be distributed via a CMS module instead of a CDN. This would be implemented as a library for an existing CMS e.g. [LocalGov Drupal](https://localgovdrupal.org/) and works in tandem with the CMS Data Creation solution.
 
 LPAs would go into their CMS and complete a form to create a policy. Upon completion, the form would allow the LPA to publish the policy to their website. Depending on the CMS, this could be as simple as clicking a button.
 
