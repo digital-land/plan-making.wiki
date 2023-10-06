@@ -71,15 +71,9 @@ There are several hosting scenarios, and they broadly fall into three categories
 Each scenario is accompanied by a diagram and uses the following key to demonstrate “as-is”, “added in a previous option” and “new to this option” items. Thus, indicating how moving through scenarios replaces more and more of the as-is parts.
 
 ![image](https://github.com/digital-land/plan-making/assets/93914515/b217c0e1-4d3f-46c2-9eb0-e0df990f16a8)
-
-Figure 1 - Scenarios Diagram Key
  
 ## Scenario: Federated 1
-<div align="right">
 <img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/a86a1d62-16ac-4478-9866-e64406c279d8"/>
-<p align="right">Figure 2 - Federated 1</p>
-</div>
-<div align="left">
 
 Simply put this is the “Guidance with data standards” scenario. Technically this is building on what currently exists in terms of hosting and is very much like continuing the as-is scenario: DLUHC provided guidance and data standards with planning data collection. 
 
@@ -113,11 +107,8 @@ The guidance (online instructions and examples) and data standards form the back
 * May increase costs of LPAs due to the need to independently create and maintain data.
 * No additional cost associated with LPA hosting as it would be re-using existing infrastructure.
 
-</div>
-
 ## Scenario: Federated 2a
 <img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/56bba27d-c54a-47b6-aa41-6edc76374a96"/>
-Figure 3 - Federated 2a
 
 In this scenario we see the addition of small independent tools provided by DLUHC. These would be intended to help with the creating and maintaining of data files that still must be presented for data collection. 
 
@@ -148,7 +139,7 @@ In terms of hosting this would likely include downloadable programmatic tools ho
 
 ## Scenario: Federated 2b
 <img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/491a5a0b-d592-4b6e-b138-fe52ec97d3b9"/>
-Figure 4 – Federated 2b
+
 This scenario bears a resemblance to Federated 2a (hence the a and b nature of the numbering), but instead of small code-based tools, or even as well as, small independent web-based services would be provided and hosted by DLUHC. The difference here is instead of a code-based tool for generating or validating the data file, a web form is provided for creating and exporting the file(s) needed for data collection. 
 
 In terms of hosting this would likely include small services hosted in public repositories on the Digital Land GitHub instance and served through GitHub Pages. Another option here is to have a separate deployment to a separate website provider, however, this would require more management and potentially some small extra cost. NB. This is in addition to the guidance hosted in Federated 1 above.
@@ -178,7 +169,6 @@ In terms of hosting this would likely include small services hosted in public re
 
 ## Scenario: Federated 3
 <img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/a6b34466-d709-4d54-b162-2c57e6e15815"/>
-Figure 5 - Federated 3
 
 This scenario introduces more capabilities provided and hosted by DLUHC. Here we are introducing visualisation tools that can be used by LPA along with their generated data files. 
 
@@ -217,7 +207,6 @@ Thus includes even more LPAs.
 
 ## Scenario: Federated 4
 <img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/94346380-7468-4b68-8a66-f504aed8cb65"/>
-Figure 6 - Federated 4
 
 This scenario introduces the next set of capabilities: processing tools. 
 
@@ -259,7 +248,6 @@ Thus includes even more LPAs.
 
 ## Scenario: Hybrid 1
 <img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/00b0233d-acb0-434d-86fd-7f9a9a205422"/>
-Figure 7 - Hybrid 1
 
 This scenario is essentially the same as Federated 4, but DLUHC hosts the cloud storage and server-side functionality. 
 
@@ -299,7 +287,6 @@ Thus includes even more LPAs then Federated 4 as no knowledge of cloud services 
  
 ## Scenario: Federated 5
 <img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/3beefc08-867f-42a5-ba19-c4263aadb060"/>
-Figure 8 - Federated 5
 
 This scenario takes all the service(s) and wraps them up into what is called a self-hosted platform. This means that each individual LPA completely hosts all the functionality and resources required. 
 
@@ -338,7 +325,6 @@ This is like the way LocalGov Drupal operates, and it would even be an option to
 
 ## Scenario: Hybrid 2
 <img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/7b24a7fb-a672-45e1-a388-05e2da5442c6"/>
-Figure 9 - Hybrid 2
 
 This scenario is a halfway house between Federated 5 and Centralised. This is because here DLUHC presents the platform as a “one stop shop” where all the services reside but ultimately the data, and potentially all visualisations, are still publishable output artefacts that would be presented by LPAs on their own websites. 
 
@@ -372,7 +358,6 @@ The improvement here is that certain CMSs could be automatically hooked in so th
  
 ## Scenario: Centralised
 <img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/38c3e691-ec3f-4b47-908f-66b9bbabe327"/>
-Figure 10 - Centralised
 
 As mentioned in previous documents this could be called “Digital Local Plans as a Platform”. A fully centralised solution would likely be an all-encompassing scalable cloud-based website using the GDS Design System, a robust backend and an appropriate data storage solution for the creation, reviewing, publishing, searching, and viewing of local plans. This would have to be fully funded, researched, specified and designed from the ground up. 
 
@@ -410,7 +395,6 @@ The intent of the above scenarios is to give a generalised view on technical, po
 We have provided an overview of all hosting scenarios here for consideration when looking at individual services or sub-services as part of the ongoing Local Plan based discoveries, alphas and betas. This can actually be seen as a flexible incremental approach to hosting within the overall operating model.
 
 ![image](https://github.com/digital-land/plan-making/assets/114409037/2b9e0b95-1f64-4597-9541-2be80700571a)
-Figure 11 - Overview.
 
 # Conclusions
 Independently, each of the scenarios above has its own merits. If we want to take out several categories discussed throughout the document in terms of best to worst, we might use the following evaluation criteria: 
@@ -430,7 +414,6 @@ Independently, each of the scenarios above has its own merits. If we want to tak
 This gives us the following table.
 
 ![image](https://github.com/digital-land/plan-making/assets/114409037/ec4fedbc-ee1a-48b7-9d8b-c475540da7e6)
-Figure 12 - Evaluating costs and benefits
 
 This table is here to drive and enable discussion. Business decisions need to be made for the following questions:
 
@@ -464,11 +447,9 @@ However, it’s important to remember that given each option really does build u
 Hosting scenarios that are less complex for LPAs to use require more complexity (and cost) for DLUHC to build (and maintain). Different services will have different user needs and existing workflows that complicate what LPAs need and can do. We can also group these into 5 at a higher architectural level.
 
 ![image](https://github.com/digital-land/plan-making/assets/114409037/5a5a270e-ff96-4e1a-86e1-92a94332b401)
-Figure 13 - Trade-offs for government and LPAs
 
 These options could be used as a stepping-stone approach where the overall service adds more and more capabilities and there is great flexibility in terms of delivery and development as we learn more and gain greater understanding and certainty. We can stay light and low cost with an aim to do more as time goes on. More co-design work is needed with LPAs in the next phase of activity to build out the benefits of these approaches and understand the adoption.
 
 ![image](https://github.com/digital-land/plan-making/assets/114409037/6c7c208f-125a-40fa-90b6-e4d63d05ffe6)
-Figure 14 - An incremental approach
 
 Vertical slices of the whole Local Plans service could be achieved through small components that we can build for quick wins, while also building up to the most encompassing solutions. Business decisions will need to be made by DLUHC about the preferred hosting for each individual service or sub-service. And individual LPAs would also be able to decide on which services or sub-services they use.
