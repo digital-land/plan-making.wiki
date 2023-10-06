@@ -71,9 +71,14 @@ There are several hosting scenarios, and they broadly fall into three categories
 Each scenario is accompanied by a diagram and uses the following key to demonstrate “as-is”, “added in a previous option” and “new to this option” items. Thus, indicating how moving through scenarios replaces more and more of the as-is parts.
 
 ![image](https://github.com/digital-land/plan-making/assets/93914515/b217c0e1-4d3f-46c2-9eb0-e0df990f16a8)
+
 Figure 1 - Scenarios Diagram Key
  
 ## Scenario: Federated 1
+<div align="right">
+   <img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/a86a1d62-16ac-4478-9866-e64406c279d8">
+Figure 2 - Federated 1
+</div>
 Simply put this is the “Guidance with data standards” scenario. Technically this is building on what currently exists in terms of hosting and is very much like continuing the as-is scenario: DLUHC provided guidance and data standards with planning data collection. 
 
 In summary this would, in terms of hosting, be:
@@ -83,8 +88,7 @@ In summary this would, in terms of hosting, be:
 
 The guidance (online instructions and examples) and data standards form the backbone of all the scenarios.
 
-<img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/a86a1d62-16ac-4478-9866-e64406c279d8">
-Figure 2 - Federated 1
+
 
 **Technical Implications**
 
