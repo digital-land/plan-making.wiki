@@ -147,9 +147,12 @@ Inspiration can also be drawn from React Leaflet; even if it wasn’t used in th
 ## Boundary drawing Capabilities
 The Mapping software requires the ability for users to select a site for their local plan. Thus the ability to render a polygon around the site has been implemented through a drawing tool. The drawing tool is built into the map software and can be enabled through the map component. Upon drawing or editing a boundary the key information is passed out of the map component to be used in the form or saved for later. Data containing coordinates of a single boundary can also be passed into the map component to be displayed as a drawn and editable component. 
 
+![image](https://github.com/digital-land/plan-making/assets/93914515/747f8b81-97fe-470b-9667-09ecf1a56d43)
 
 ## Displaying PDP data layers
 In order to aid in the act of site selection, data from the Planning data platform ( PDP ) can be displayed on the map component. The type of data (e.g. Ancient Forest, Brownfield Site etc.) can be selected through the dataset options on the side of the map component view. The PDP data displayed is restricted by the borders of the visible map, meaning that users are only rendering data on the visible portion of the map. This was done to avert large overhead as the PDP takes longer to return data on a large area. A future recommendation would be to follow suit of the [National map of planning data](https://www.planning.data.gov.uk/map/). Upon loading the platform a request is made to the PDP to collect all potentially used data. The data is then displayed immediately upon choosing datasets avoiding the overhead from the data requests completely.
+
+![image](https://github.com/digital-land/plan-making/assets/93914515/b33a6abd-fec1-4947-a6d2-256e19fc2620)
 
 # Key Findings and Recommendations
 A reusable map component that can capture boundaries delivers a great deal of value due to; it being core functionality missing by LPAs currently, being able to natively display key information from the Planning Data Platform, and it having a wide range of uses beyond just the site identification form use investigated in the alpha.
