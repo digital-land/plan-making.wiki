@@ -466,6 +466,6 @@ However, it’s important to remember that given each option really does build u
 * Opting for a fully centralised approach would rule out many of the other scenarios and would incur significant DLUHC costs and require hiring and setting up a team. At this stage of the work, we would not recommend this because the benefits that this approach could bring do not yet justify the costs and narrowing down the other scenarios.
 * More co-design work is needed with LPAs in the next phase of activity to build out the benefits of some of these approaches and understand the adoption implications.
 
-
+**Business decisions will need to be made about the preferred hosting for each individual service or sub-service.**
 
 
