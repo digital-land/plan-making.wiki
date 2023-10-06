@@ -77,9 +77,9 @@ Figure 1 - Scenarios Diagram Key
 ## Scenario: Federated 1
 <div align="right">
 <img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/a86a1d62-16ac-4478-9866-e64406c279d8"/>
-Figure 2 - Federated 1
+<p align="right">Figure 2 - Federated 1</p>
 </div>
-<div>
+<div align="left">
 
 Simply put this is the “Guidance with data standards” scenario. Technically this is building on what currently exists in terms of hosting and is very much like continuing the as-is scenario: DLUHC provided guidance and data standards with planning data collection. 
 
