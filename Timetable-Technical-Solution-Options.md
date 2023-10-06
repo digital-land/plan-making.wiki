@@ -120,9 +120,13 @@ As part of the alpha an end-to-end proof of concept for timetables was built. Th
 
 ## Creation of Timetable Data
 
-<img align="right" width="40%" src="https://github.com/digital-land/plan-making/assets/47323438/2f272b98-8ea8-4c43-8517-ba9cf42bd09e"/>
-
 To investigate how timetable data files could be created, a PoC timetable form was created to capture and output timetable data. The form matched the UCD prototype designs and followed the recommended GDS pattern by asking questions across multiple pages.
+
+<p align="center">
+<kbd>
+<img src="https://github.com/digital-land/plan-making/assets/47323438/2f272b98-8ea8-4c43-8517-ba9cf42bd09e" />
+</kbd>
+</P>
 
 The form showcased how a DLUHC hosted form could allow LPAs to:
 
@@ -136,14 +140,18 @@ Once all of the questions in the form were answered, the user would be taken to 
 
 ## Storage of Timetable Data
 
-<img align="right" width="40%" src="https://github.com/digital-land/plan-making/assets/47323438/f4ade73f-592e-492f-862f-f548ab1a1432"/>
-
 A federated data storage solution was used for the PoC. This options was explored because:
 
 * Federated data storage is a less common and more difficult solution, therefore we wanted to test the validity of this approach.
 * It was indicated that LPAs would likely want to retain control of their data, making a federated approach the more likely solution going into beta.
 
 Federated storage proved to be an effective solution for the timetable data file. The form would provide a download of the file, which would get saved onto the user’s computer. This file could then be used to publish a visualisation of the timetable to a website. The federated data could also be edited by re-uploading it into the form.
+
+<p align="center">
+<kbd>
+<img src="https://github.com/digital-land/plan-making/assets/47323438/f4ade73f-592e-492f-862f-f548ab1a1432" />
+</kbd>
+</P>
 
 While a federated solution was explored, this does not preclude using centralised storage. As part of other PoC work, centralised storage was also proven effective for managing form data. This approach kept data in a local cache and periodically synced the data with an s3 bucket-like storage. It was designed to be vendor agnostic, proving any cloud provided storage provider could be used.
 
@@ -157,9 +165,13 @@ Therefore, the format used in the PoC was JavaScript Object Notation (JSON) inst
 
 ## Visualisation of Timetable Data
 
-<img align="right" width="40%" src="https://github.com/digital-land/plan-making/assets/47323438/a380a1e5-7c55-4e8a-a082-cb6b74c84f7e"/>
-
 The timetable visualisation supported being added to an LPAs existing website via a CDN. The visualisation was built using a JavaScript library (React), so could be added to any existing HTML web page or CMS with small code snippets.
+
+<p align="center">
+<kbd>
+<img src="https://github.com/digital-land/plan-making/assets/47323438/a380a1e5-7c55-4e8a-a082-cb6b74c84f7e" />
+</kbd>
+</P>
 
 The steps needed would be as follows:
 
@@ -199,71 +211,3 @@ The PoC shows that there is a small-scale technically viable solution for timeta
 * Visualisation components, distributed via a CDN, that can be used by LPAs on their websites with a simple code snippet.
 
 These options don’t preclude the LPAs from handcrafting data files, or creating their own visualisations. It merely aims to help them do so, in order to meet new policy. These options could be further refined and made available to LPAs to trial. This would give a better understanding if this solution can really help them meet the new policy criteria and where the immediate pitfalls are, especially with regards to adoption.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
