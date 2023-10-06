@@ -119,7 +119,7 @@ A CMS would greatly reduce the technical onus on LPAs, by allowing them to easil
 
 # Alpha Investigation and Proof of Concept
 
-As part of the Apha we build an end-to-end proof of concept for a policy builder. This used an example data standard we created ourselves, then built upon that with tools for: data creation, storage and visualisation.
+As part of the alpha an end-to-end proof of concept for a policy builder was built. This used an example data standard, then built upon that with tools for: data creation, storage and visualisation.
 
 ## Creation of Policy Data
 
