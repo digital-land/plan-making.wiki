@@ -64,7 +64,7 @@ There are several hosting scenarios, and they broadly fall into three categories
 
 * **Federated**: Using a federated architecture pattern that allows data and its processing to be organised and held by each individual LPA but uses standards for interoperability and information sharing designed by DLUHC.
 
-** *Centralised**: Using a centralised architecture pattern that sees all the functions, resources and data controlled by DLUHC (or a third party) on behalf of all the LPAs.
+* **Centralised**: Using a centralised architecture pattern that sees all the functions, resources and data controlled by DLUHC (or a third party) on behalf of all the LPAs.
 
 * **Hybrid**: Using a mixture of mostly federated architecture, but where some of the resources and data is controlled centrally by DLUHC (or a third party) on behalf of all the LPAs.
 
