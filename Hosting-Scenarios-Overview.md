@@ -75,8 +75,11 @@ Each scenario is accompanied by a diagram and uses the following key to demonstr
 Figure 1 - Scenarios Diagram Key
  
 ## Scenario: Federated 1
+<div align="right">
 <img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/a86a1d62-16ac-4478-9866-e64406c279d8"/>
 Figure 2 - Federated 1
+</div>
+<div>
 
 Simply put this is the “Guidance with data standards” scenario. Technically this is building on what currently exists in terms of hosting and is very much like continuing the as-is scenario: DLUHC provided guidance and data standards with planning data collection. 
 
@@ -109,6 +112,8 @@ The guidance (online instructions and examples) and data standards form the back
 * No development costs for DLUHC outside of content design.
 * May increase costs of LPAs due to the need to independently create and maintain data.
 * No additional cost associated with LPA hosting as it would be re-using existing infrastructure.
+
+</div>
 
 ## Scenario: Federated 2a
 <img align="right" src="https://github.com/digital-land/plan-making/assets/93914515/56bba27d-c54a-47b6-aa41-6edc76374a96"/>
