@@ -125,6 +125,12 @@ As part of the alpha an end-to-end proof of concept for a policy builder was bui
 
 To investigate how policy data files could be created, a PoC policy form was created to capture and out policy data. The form matched the UCD prototype designs and asked all questions on a single page. It showcased how a DLUHC hosted for could allow LPAs to create a brand new policy from scratch. It would also be possible to extend the functionality of the form, allowing previously created policy data to be uploaded into the form and edited.
 
+<p align="center">
+<kbd>
+<img src="https://github.com/digital-land/plan-making/assets/47323438/37bb3656-fbf3-496d-8f8f-d9b67505c648" />
+</kbd>
+</p>
+
 The pages on the form could be validated to ensure that LPAs provide information that meets data standards. For example, validating that dates are not in the past. If errors did occur, a message indicating that the data is invalid could be presented to the user, giving them instant visual feedback to help correct the data.
 
 Once all of the questions in the form were answered, the user would be taken to a final page with a download button. Clicking this button would save a copy of the file to the user's computer.
@@ -149,7 +155,15 @@ Therefore, the format used in the PoC was JavaScript Object Notation (JSON) inst
 
 ## Visualisation of Policy Data
 
-The policy visualisation supported being added to an LPAs existing website via a CDN. The visualisation was built using a JavaScript library (React), so could be added to any existing HTML web page or CMS with small code snippets. The steps needed would be as follows:
+The policy visualisation supported being added to an LPAs existing website via a CDN. The visualisation was built using a JavaScript library (React), so could be added to any existing HTML web page or CMS with small code snippets.
+
+<p align="center">
+<kbd>
+<img src="https://github.com/digital-land/plan-making/assets/47323438/68771ab6-dff5-4258-b8b0-c77a68912a74" />
+</kbd>
+</p>
+
+The steps needed would be as follows:
 
 Inject the DLUHC code into an existing webpage or CMS via the CDN:
 ```
