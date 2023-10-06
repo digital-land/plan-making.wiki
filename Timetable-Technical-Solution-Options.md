@@ -157,11 +157,13 @@ Therefore, the format used in the PoC was JavaScript Object Notation (JSON) inst
 
 ## Visualisation of Timetable Data
 
-<img align="right" width="40%" src="https://github.com/digital-land/plan-making/assets/47323438/a380a1e5-7c55-4e8a-a082-cb6b74c84f7e"/>
+<img align="right" width="60%" src="https://github.com/digital-land/plan-making/assets/47323438/a380a1e5-7c55-4e8a-a082-cb6b74c84f7e"/>
 
-The timetable visualisation supported being added to an LPAs existing website via a CDN. The visualisation was built using a JavaScript library (React), so could be added to any existing HTML web page or CMS with small code snippets. The steps needed would be as follows:
+The timetable visualisation supported being added to an LPAs existing website via a CDN. The visualisation was built using a JavaScript library (React), so could be added to any existing HTML web page or CMS with small code snippets.
 
-_Inject the DLUHC code into an existing webpage or CMS via the CDN:_
+The steps needed would be as follows:
+
+Inject the DLUHC code into an existing webpage or CMS via the CDN:
 ```
 <head>
   <script type="module" src="https://cdn.jsdelivr.net/dluhc.js"></script>
@@ -169,7 +171,7 @@ _Inject the DLUHC code into an existing webpage or CMS via the CDN:_
 </head>
 ```
 
-_Render the timetable component with the data file:_
+Render the timetable component with the data file:
 ```
 <body>
   <div id="timetable" role="main"></div>
