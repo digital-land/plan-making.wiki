@@ -116,7 +116,7 @@ A CMS would greatly reduce the technical onus on LPAs, by allowing them to easil
 
 # Alpha Investigation and Proof of Concept
 
-As part of the Apha an end-to-end proof of concept for timetables was built. This used the existing timetable data standard, defined by the Planning Data Platform, then built upon that with tools for: data creation, storage and visualisation.
+As part of the alpha an end-to-end proof of concept for timetables was built. This used the existing timetable data standard, defined by the Planning Data Platform, then built upon that with tools for: data creation, storage and visualisation.
 
 ## Creation of Timetable Data
 
@@ -135,8 +135,6 @@ Once all of the questions in the form were answered, the user would be taken to 
 ## Storage of Timetable Data
 
 A federated data storage solution was used for the PoC. This options was explored because:
-
-
 
 * Federated data storage is a less common and more difficult solution, therefore we wanted to test the validity of this approach.
 * It was indicated that LPAs would likely want to retain control of their data, making a federated approach the more likely solution going into beta.
