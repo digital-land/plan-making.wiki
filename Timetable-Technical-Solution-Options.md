@@ -122,6 +122,14 @@ As part of the alpha an end-to-end proof of concept for timetables was built. Th
 
 To investigate how timetable data files could be created, a PoC timetable form was created to capture and output timetable data. The form matched the UCD prototype designs and followed the recommended GDS pattern by asking questions across multiple pages.
 
+_The form landing page with options to create and update a timetable_
+
+![image](https://github.com/digital-land/plan-making/assets/47323438/35f2f92b-575d-46df-a556-ea22d72652fa)
+
+_An example page from the form_
+
+![image](https://github.com/digital-land/plan-making/assets/47323438/2f272b98-8ea8-4c43-8517-ba9cf42bd09e)
+
 The form showcased how a DLUHC hosted form could allow LPAs to:
 
 * Create a brand new timetable from scratch, where the fields in the form are empty and the LPA must provide all of the information.
@@ -130,6 +138,10 @@ The form showcased how a DLUHC hosted form could allow LPAs to:
 The pages on the form could be validated to ensure that LPAs provide information that meets data standards. For example, validating that dates are not in the past. If errors did occur, a message indicating that the data is invalid could be presented to the user, giving them instant visual feedback to help correct the data.
 
 Once all of the questions in the form were answered, the user would be taken to a final page with a download button. Clicking this button would save a copy of the file to the user's computer.
+
+_The final page of the form to export the timetable_
+
+![image](https://github.com/digital-land/plan-making/assets/47323438/f4ade73f-592e-492f-862f-f548ab1a1432)
 
 
 ## Storage of Timetable Data
@@ -145,8 +157,6 @@ While a federated solution was explored, this does not preclude using centralise
 
 The format of the data file was also an important consideration of the PoC work. Initially Comma-Separated Values (CSV) was used as the timetable file format. This matched the format many LPAs currently use to store timetable data. However, this format had several downsides when used in this PoC:
 
-
-
 * Validation and processing the data was more difficult and mistakes were more likely to be introduced.
 * Two files were needed to represent a full timetable: one for general timetable information, (e.g. title, description, publish date, etc.) and one for the timetable stages. This made it more difficult for LPAs to manage the data in a federated storage solution.
 
@@ -157,7 +167,7 @@ Therefore, the format used in the PoC was JavaScript Object Notation (JSON) inst
 
 The timetable visualisation supported being added to an LPAs existing website via a CDN. The visualisation was built using a JavaScript library (React), so could be added to any existing HTML web page or CMS with small code snippets. The steps needed would be as follows:
 
-Inject the DLUHC code into an existing webpage or CMS via the CDN:
+_Inject the DLUHC code into an existing webpage or CMS via the CDN:_
 ```
 <head>
   <script type="module" src="https://cdn.jsdelivr.net/dluhc.js"></script>
@@ -165,7 +175,7 @@ Inject the DLUHC code into an existing webpage or CMS via the CDN:
 </head>
 ```
 
-Render the timetable component with the data file:
+_Render the timetable component with the data file:_
 ```
 <body>
   <div id="timetable" role="main"></div>
@@ -179,6 +189,10 @@ Render the timetable component with the data file:
   </script>
 </body>
 ```
+
+_An example of a rendered timetable:_
+
+![image](https://github.com/digital-land/plan-making/assets/47323438/a380a1e5-7c55-4e8a-a082-cb6b74c84f7e)
 
 All of this code is static, so can be copied from online instructions and examples. The only parts that would need to change would be the configuration options, such as the location of their timetable data file.
 
