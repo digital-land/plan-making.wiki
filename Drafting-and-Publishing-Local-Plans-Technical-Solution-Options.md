@@ -118,3 +118,10 @@ LPAs would go into their CMS and complete a form to create a policy. Upon comple
 A CMS would greatly reduce the technical onus on LPAs, by allowing them to easily create, update and publish policies. However, the number of LPAs that could use this system would be limited to those that are using the same CMS that DLUHC choose to support. For example, if the CMS was LocalGov Drupal, only LPAs using LocalGov Drupal would benefit. One solution would be for DLUHC to provide both a CDN component and a CMS component/module. This would mean maintaining two systems, but would support the maximum number of LPAs.
 
 # Alpha Investigation and Proof of Concept
+
+# Technical Recommendations
+Every option discussed is technically feasible, but has different benefits and downsides. Therefore, a recommendation depends on what criteria are most important. The options presented are not final, they can be built upon as incremental steps to reach a specific goal. Based on the findings from the alpha investigation, some recommendations can be made as next steps for Drafting and Publishing Local Plans.
+
+The PoC proves there is a scalable technically viable solution for policy that can incorporate maps into forms. This can be built into any of the hosting options from Federated 2b up to Centralised. The data findings demonstrate that there is a wide variety of possible models that could fit policy but refinement is required, especially around controlled lists, e.g. policy themes.
+
+Recommendation would therefore be to create a way to work with LPAs in order to refine possible data standards and the way that data is captured. Making it available to LPAs so that we can do co-design work and better understand if this implementation can really help them meet that new policy criteria and where the immediate pitfalls are. This would involve progressing to an additional alpha where a prototype “research tool” is created, acting as a starting point for gathering policy data from LPAs.
