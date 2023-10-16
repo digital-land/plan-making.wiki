@@ -1,4 +1,4 @@
-This page is part of a series looking at possible technical solutions to digitising the local plan process. It should be understandable on its own, but it is recommended to also read the [Hosting Options Overview](https://github.com/digital-land/plan-making/wiki/Hosting-Options-Overview), to get an idea of how the different options fit within the bigger picture.
+This page is part of a series looking at possible technical solutions to digitising the local plan process. It should be understandable on its own, but it is recommended to also read the [Hosting Scenarios Overview](https://github.com/digital-land/plan-making/wiki/Hosting-Scenarios-Overview), to get an idea of how the different options fit within the bigger picture.
 The focus of this page is to provide an overview of the technical solution options for Local Planning Authorities (LPAs) to create a local plan and host it on their local government websites. It will cover the different technical solutions, give an overview of the proof of concept built during the Alpha, and provide recommendations going forward into Beta.
 
 # Background
